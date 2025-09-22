@@ -1,0 +1,2001 @@
+appointment_id,patient_id,dentist_id,appointment_date,duration_minutes,treatment_type,treatment_cost,status
+1,294,1,2025-01-18,60,Whitening,700,Completed
+2,121,1,2024-06-24,60,Crown,1000,Completed
+3,208,9,2024-01-30,30,Root Canal,1500,Completed
+4,470,5,2022-05-22,60,Crown,1000,Completed
+5,491,3,2024-03-03,60,Filling,250,Completed
+6,311,6,2023-11-24,90,Cleaning,300,Completed
+7,242,9,2025-06-10,90,Crown,1000,Completed
+8,387,10,2022-03-28,45,Implant,5000,Completed
+9,361,6,2023-12-06,30,Filling,250,Completed
+10,425,9,2022-07-24,30,Filling,250,Completed
+11,85,6,2024-03-08,45,Filling,250,Completed
+12,368,10,2023-10-08,90,Braces,4000,Completed
+13,229,1,2023-12-11,90,Braces,4000,Cancelled
+14,234,10,2024-05-26,90,Cleaning,300,Completed
+15,414,5,2022-03-31,30,Filling,250,Completed
+16,2,4,2024-05-18,30,Root Canal,1500,Completed
+17,359,2,2023-12-20,30,Braces,4000,Completed
+18,242,1,2024-11-11,30,Braces,4000,No-show
+19,70,7,2025-06-07,60,Root Canal,1500,Completed
+20,470,7,2023-04-24,60,Root Canal,1500,Completed
+21,339,9,2025-01-28,90,Braces,4000,Completed
+22,61,3,2022-02-03,45,Crown,1000,Cancelled
+23,115,1,2023-09-08,90,Filling,250,Completed
+24,369,9,2023-01-31,30,Whitening,700,Completed
+25,118,4,2025-06-22,90,Filling,250,Completed
+26,97,2,2022-01-05,90,Whitening,700,Completed
+27,315,1,2025-03-04,30,Implant,5000,Completed
+28,305,1,2022-12-05,45,Cleaning,300,Completed
+29,447,1,2024-06-17,90,Filling,250,Completed
+30,225,4,2022-04-24,45,Crown,1000,Completed
+31,29,3,2022-03-12,45,Implant,5000,Cancelled
+32,375,10,2023-10-21,60,Cleaning,300,Completed
+33,345,6,2023-06-20,60,Filling,250,Completed
+34,339,9,2024-12-24,45,Whitening,700,Cancelled
+35,32,9,2022-04-10,45,Root Canal,1500,Completed
+36,285,8,2024-04-20,45,Crown,1000,Completed
+37,344,7,2022-04-04,30,Whitening,700,Cancelled
+38,77,5,2022-04-18,60,Crown,1000,Completed
+39,243,4,2024-01-04,90,Cleaning,300,Completed
+40,74,8,2022-02-19,45,Whitening,700,Cancelled
+41,214,9,2023-03-22,30,Filling,250,Completed
+42,105,6,2023-09-28,45,Root Canal,1500,Completed
+43,48,9,2022-10-07,30,Root Canal,1500,Completed
+44,345,10,2025-04-09,45,Braces,4000,Completed
+45,412,10,2022-07-30,30,Implant,5000,Completed
+46,465,6,2025-04-04,45,Root Canal,1500,Completed
+47,98,2,2024-09-23,60,Braces,4000,Completed
+48,361,4,2025-02-06,90,Cleaning,300,Completed
+49,398,5,2024-09-30,90,Cleaning,300,Completed
+50,184,5,2023-10-16,90,Root Canal,1500,Completed
+51,255,8,2023-08-05,60,Whitening,700,Completed
+52,241,6,2023-08-18,30,Implant,5000,No-show
+53,24,10,2023-11-28,45,Whitening,700,Completed
+54,134,9,2023-08-10,45,Crown,1000,Completed
+55,169,4,2023-08-07,90,Whitening,700,Completed
+56,256,9,2022-05-05,90,Filling,250,Completed
+57,251,8,2024-11-26,60,Whitening,700,Completed
+58,181,3,2024-10-25,90,Cleaning,300,Completed
+59,95,9,2024-04-17,45,Crown,1000,Completed
+60,434,2,2022-07-26,30,Filling,250,Completed
+61,71,4,2024-10-12,30,Implant,5000,Completed
+62,112,9,2025-08-29,30,Crown,1000,Completed
+63,327,10,2023-06-25,90,Whitening,700,Completed
+64,4,9,2022-07-04,90,Crown,1000,Completed
+65,370,5,2022-10-05,90,Braces,4000,Completed
+66,358,7,2024-04-14,60,Braces,4000,Completed
+67,269,3,2023-09-03,45,Braces,4000,Cancelled
+68,130,6,2024-04-01,45,Cleaning,300,Completed
+69,192,7,2022-07-17,60,Implant,5000,Completed
+70,357,4,2025-02-04,90,Filling,250,Completed
+71,42,1,2022-12-12,60,Crown,1000,Completed
+72,283,8,2025-07-20,30,Root Canal,1500,Completed
+73,88,2,2022-01-06,30,Crown,1000,Completed
+74,402,6,2025-03-20,90,Implant,5000,Completed
+75,118,4,2022-02-05,30,Filling,250,Cancelled
+76,39,5,2023-04-09,90,Whitening,700,Completed
+77,162,1,2023-12-21,30,Cleaning,300,Cancelled
+78,421,7,2024-11-12,45,Filling,250,Completed
+79,124,10,2025-01-22,30,Whitening,700,Completed
+80,170,7,2024-04-25,90,Crown,1000,Cancelled
+81,371,2,2023-10-21,45,Implant,5000,No-show
+82,119,2,2024-04-06,60,Braces,4000,Completed
+83,489,10,2023-08-13,60,Filling,250,Completed
+84,325,5,2025-07-03,90,Implant,5000,Completed
+85,284,7,2022-12-23,90,Root Canal,1500,Completed
+86,339,7,2023-01-20,90,Cleaning,300,Completed
+87,409,4,2023-12-17,30,Implant,5000,Completed
+88,195,3,2023-06-22,30,Braces,4000,Completed
+89,47,1,2022-08-29,90,Whitening,700,Completed
+90,139,2,2023-03-05,60,Root Canal,1500,Completed
+91,230,9,2022-10-20,45,Braces,4000,Completed
+92,182,9,2025-01-31,90,Braces,4000,Completed
+93,167,7,2025-04-04,30,Filling,250,Completed
+94,399,2,2022-06-25,30,Whitening,700,Completed
+95,351,7,2022-02-20,45,Filling,250,Completed
+96,138,8,2025-06-11,45,Cleaning,300,Completed
+97,142,7,2024-10-22,45,Braces,4000,Completed
+98,185,5,2023-10-14,60,Root Canal,1500,Completed
+99,305,10,2024-08-13,45,Crown,1000,Completed
+100,156,1,2025-04-05,45,Root Canal,1500,Completed
+101,195,6,2022-01-25,90,Whitening,700,Completed
+102,422,10,2023-01-09,90,Whitening,700,Completed
+103,486,4,2022-11-17,45,Whitening,700,Completed
+104,204,6,2022-04-15,90,Whitening,700,Completed
+105,252,10,2022-06-06,60,Crown,1000,Completed
+106,419,7,2024-07-11,45,Whitening,700,Completed
+107,103,10,2022-02-22,60,Braces,4000,Cancelled
+108,14,8,2023-11-25,45,Crown,1000,Completed
+109,426,2,2024-07-17,45,Root Canal,1500,Completed
+110,325,5,2024-11-09,90,Crown,1000,Completed
+111,367,7,2024-12-28,45,Whitening,700,Completed
+112,307,8,2022-03-17,90,Braces,4000,Completed
+113,472,7,2023-01-16,90,Filling,250,Completed
+114,360,9,2025-02-24,30,Implant,5000,No-show
+115,337,6,2022-03-10,30,Braces,4000,Completed
+116,289,7,2023-09-17,45,Crown,1000,Completed
+117,6,2,2023-11-13,60,Implant,5000,Completed
+118,266,9,2022-12-31,60,Cleaning,300,Completed
+119,238,10,2024-04-18,45,Root Canal,1500,Completed
+120,248,2,2022-12-04,45,Whitening,700,No-show
+121,44,2,2025-03-17,60,Root Canal,1500,Cancelled
+122,234,4,2025-04-20,45,Whitening,700,Completed
+123,225,8,2022-03-29,90,Whitening,700,Completed
+124,415,2,2022-08-06,60,Braces,4000,Completed
+125,56,3,2024-02-22,30,Implant,5000,Completed
+126,82,6,2023-03-26,45,Filling,250,Completed
+127,208,3,2022-12-30,90,Root Canal,1500,Completed
+128,203,1,2025-06-21,45,Crown,1000,Completed
+129,200,1,2025-02-10,45,Root Canal,1500,Completed
+130,361,2,2024-06-13,45,Cleaning,300,Completed
+131,96,6,2023-05-11,30,Implant,5000,Cancelled
+132,135,8,2024-06-16,60,Cleaning,300,Completed
+133,201,10,2024-07-17,60,Filling,250,Completed
+134,235,10,2025-04-15,30,Whitening,700,Completed
+135,410,5,2024-11-10,45,Implant,5000,Completed
+136,61,4,2025-06-25,30,Crown,1000,Completed
+137,356,3,2023-05-14,60,Braces,4000,Completed
+138,295,7,2023-01-04,90,Root Canal,1500,Completed
+139,276,3,2023-04-14,90,Cleaning,300,Completed
+140,96,6,2022-08-11,45,Root Canal,1500,Completed
+141,184,1,2024-10-22,90,Filling,250,Completed
+142,197,9,2024-03-20,90,Cleaning,300,Completed
+143,213,8,2022-12-10,90,Root Canal,1500,Completed
+144,16,4,2023-10-05,90,Cleaning,300,Completed
+145,276,5,2023-04-12,60,Braces,4000,Completed
+146,381,8,2023-03-04,45,Implant,5000,Completed
+147,397,9,2022-04-05,30,Filling,250,Completed
+148,22,8,2024-05-14,60,Filling,250,Completed
+149,425,4,2024-07-08,45,Root Canal,1500,Completed
+150,231,5,2025-02-16,60,Implant,5000,No-show
+151,225,2,2022-09-30,60,Implant,5000,Completed
+152,302,6,2024-08-30,45,Cleaning,300,Completed
+153,402,4,2024-11-20,90,Cleaning,300,Completed
+154,180,9,2023-10-26,45,Implant,5000,Completed
+155,166,5,2024-05-13,60,Filling,250,Completed
+156,440,9,2024-02-09,60,Filling,250,Completed
+157,403,7,2022-03-14,30,Cleaning,300,No-show
+158,65,3,2023-06-20,30,Whitening,700,Cancelled
+159,425,4,2024-09-26,45,Cleaning,300,Completed
+160,324,5,2024-11-08,90,Root Canal,1500,Completed
+161,325,2,2023-08-16,90,Root Canal,1500,Completed
+162,356,6,2025-05-05,90,Filling,250,Completed
+163,2,2,2024-03-25,90,Root Canal,1500,Completed
+164,184,2,2023-05-11,90,Crown,1000,Completed
+165,423,4,2024-12-17,90,Cleaning,300,No-show
+166,146,6,2023-10-09,90,Whitening,700,Completed
+167,404,6,2023-09-27,45,Filling,250,Cancelled
+168,402,8,2022-08-20,30,Braces,4000,Completed
+169,81,8,2023-04-11,30,Braces,4000,Cancelled
+170,220,4,2023-08-08,90,Braces,4000,No-show
+171,448,5,2022-10-13,45,Crown,1000,Completed
+172,43,6,2025-03-17,30,Crown,1000,Completed
+173,157,4,2024-04-15,45,Braces,4000,Completed
+174,49,1,2024-01-06,90,Crown,1000,Completed
+175,304,4,2023-01-10,45,Root Canal,1500,Completed
+176,176,2,2025-08-12,90,Braces,4000,Completed
+177,37,4,2022-12-17,90,Crown,1000,Completed
+178,53,2,2023-04-13,90,Braces,4000,Completed
+179,71,7,2025-08-25,60,Whitening,700,Cancelled
+180,74,2,2025-01-04,45,Crown,1000,No-show
+181,226,6,2022-08-13,30,Filling,250,Completed
+182,471,7,2025-06-05,45,Crown,1000,Completed
+183,460,2,2023-12-21,90,Implant,5000,Completed
+184,374,7,2022-03-31,45,Implant,5000,Completed
+185,72,4,2024-05-23,60,Root Canal,1500,Completed
+186,284,10,2023-10-04,60,Crown,1000,Completed
+187,14,5,2023-10-10,60,Implant,5000,Cancelled
+188,97,7,2024-05-15,45,Filling,250,Completed
+189,460,4,2024-04-03,60,Crown,1000,Completed
+190,256,10,2022-07-28,90,Root Canal,1500,Completed
+191,7,6,2023-08-27,30,Filling,250,Cancelled
+192,430,10,2023-01-13,60,Cleaning,300,Completed
+193,89,8,2023-02-01,90,Whitening,700,Completed
+194,8,5,2022-11-12,30,Braces,4000,Completed
+195,486,7,2023-05-29,45,Braces,4000,Cancelled
+196,393,7,2024-10-01,60,Crown,1000,Completed
+197,328,9,2022-05-03,90,Crown,1000,Completed
+198,41,9,2023-11-30,45,Whitening,700,Completed
+199,168,7,2025-08-08,45,Implant,5000,Completed
+200,374,4,2023-07-31,30,Whitening,700,Completed
+201,223,2,2022-05-24,30,Cleaning,300,Completed
+202,159,3,2024-04-12,90,Filling,250,Completed
+203,360,1,2025-01-30,30,Braces,4000,Completed
+204,268,9,2025-07-12,45,Root Canal,1500,No-show
+205,384,5,2022-10-23,60,Cleaning,300,Completed
+206,172,7,2022-03-22,30,Implant,5000,Cancelled
+207,365,10,2023-02-22,60,Filling,250,Completed
+208,185,1,2023-08-09,30,Root Canal,1500,Completed
+209,189,3,2024-11-12,90,Implant,5000,Completed
+210,294,2,2024-07-28,60,Implant,5000,Completed
+211,23,1,2024-07-25,45,Crown,1000,Completed
+212,197,3,2022-03-03,45,Braces,4000,Completed
+213,412,7,2022-04-24,45,Implant,5000,Completed
+214,469,6,2022-10-20,45,Whitening,700,Completed
+215,191,2,2025-06-03,60,Implant,5000,Completed
+216,265,1,2025-03-29,30,Cleaning,300,Completed
+217,444,5,2024-07-01,90,Braces,4000,Cancelled
+218,234,1,2025-01-30,60,Whitening,700,Completed
+219,402,5,2024-11-09,60,Cleaning,300,Completed
+220,498,8,2024-05-18,45,Root Canal,1500,Completed
+221,390,4,2022-12-04,45,Crown,1000,Cancelled
+222,13,4,2024-01-15,45,Braces,4000,Cancelled
+223,450,1,2022-11-21,60,Crown,1000,Completed
+224,193,5,2023-06-02,60,Braces,4000,Completed
+225,122,7,2023-04-16,30,Cleaning,300,Completed
+226,73,5,2022-01-24,90,Braces,4000,No-show
+227,460,9,2022-11-26,30,Braces,4000,Cancelled
+228,235,2,2022-10-23,90,Crown,1000,Cancelled
+229,420,7,2025-02-25,30,Filling,250,Completed
+230,223,3,2022-07-02,30,Filling,250,Completed
+231,162,7,2025-03-06,45,Whitening,700,Completed
+232,120,2,2025-03-17,60,Whitening,700,Completed
+233,300,2,2024-01-14,45,Cleaning,300,Completed
+234,239,6,2023-01-12,45,Braces,4000,Completed
+235,494,4,2024-12-16,90,Braces,4000,Completed
+236,437,2,2024-07-27,90,Whitening,700,Completed
+237,156,10,2024-12-29,30,Cleaning,300,Completed
+238,168,3,2022-11-14,30,Cleaning,300,Completed
+239,183,7,2023-09-09,30,Crown,1000,Completed
+240,420,3,2023-01-07,30,Crown,1000,Completed
+241,285,9,2024-05-07,30,Root Canal,1500,Cancelled
+242,412,3,2023-05-15,45,Braces,4000,Completed
+243,400,4,2025-04-19,30,Braces,4000,Completed
+244,191,2,2023-03-16,45,Cleaning,300,Completed
+245,34,4,2023-08-15,60,Implant,5000,Completed
+246,464,6,2023-12-26,90,Implant,5000,Completed
+247,26,3,2024-04-08,30,Braces,4000,Cancelled
+248,255,1,2024-10-04,90,Implant,5000,Completed
+249,182,4,2023-07-13,90,Crown,1000,Completed
+250,453,3,2023-04-25,45,Whitening,700,Completed
+251,126,5,2023-02-11,30,Filling,250,Completed
+252,246,1,2023-07-13,90,Root Canal,1500,Cancelled
+253,215,4,2024-03-07,30,Whitening,700,Completed
+254,279,1,2024-02-12,45,Crown,1000,No-show
+255,246,9,2023-12-25,90,Implant,5000,Completed
+256,258,6,2022-06-03,90,Whitening,700,Cancelled
+257,164,10,2025-06-01,90,Whitening,700,Completed
+258,399,5,2025-01-27,45,Braces,4000,Cancelled
+259,272,6,2023-12-31,30,Implant,5000,No-show
+260,337,4,2025-03-29,45,Cleaning,300,Completed
+261,470,1,2025-07-28,60,Filling,250,Completed
+262,409,7,2023-05-13,45,Filling,250,Completed
+263,89,3,2022-11-12,60,Implant,5000,No-show
+264,378,6,2023-07-30,45,Filling,250,Completed
+265,486,10,2023-05-02,30,Crown,1000,Completed
+266,429,8,2023-10-06,45,Filling,250,Cancelled
+267,47,1,2022-03-13,60,Cleaning,300,Completed
+268,270,8,2024-05-23,45,Filling,250,Completed
+269,104,3,2022-12-10,30,Whitening,700,Cancelled
+270,411,6,2025-02-25,60,Crown,1000,Completed
+271,361,3,2022-08-15,30,Braces,4000,Completed
+272,187,2,2022-01-26,30,Implant,5000,Completed
+273,203,10,2023-02-10,60,Crown,1000,Cancelled
+274,70,3,2024-05-09,30,Whitening,700,Completed
+275,250,6,2024-06-26,90,Implant,5000,Completed
+276,356,10,2024-06-18,45,Crown,1000,No-show
+277,418,3,2025-01-23,60,Cleaning,300,Completed
+278,151,3,2023-10-11,90,Whitening,700,Completed
+279,360,10,2023-04-04,45,Crown,1000,Completed
+280,495,10,2022-08-25,90,Implant,5000,No-show
+281,472,10,2022-11-01,30,Cleaning,300,Completed
+282,480,8,2023-05-28,45,Crown,1000,Completed
+283,122,6,2022-12-24,45,Whitening,700,Completed
+284,494,2,2023-08-14,60,Cleaning,300,Completed
+285,108,4,2024-06-04,60,Root Canal,1500,Completed
+286,56,1,2025-07-18,30,Whitening,700,Completed
+287,215,3,2023-01-17,30,Root Canal,1500,Completed
+288,180,9,2024-02-15,90,Root Canal,1500,Cancelled
+289,404,10,2024-05-05,90,Braces,4000,Completed
+290,410,1,2024-10-13,45,Cleaning,300,Completed
+291,488,2,2024-11-29,60,Braces,4000,Completed
+292,193,3,2023-06-09,30,Whitening,700,Completed
+293,48,6,2023-02-04,30,Filling,250,Cancelled
+294,483,3,2025-03-31,90,Crown,1000,Completed
+295,170,4,2025-06-30,90,Cleaning,300,Completed
+296,370,9,2024-01-30,45,Root Canal,1500,Completed
+297,122,2,2025-01-29,60,Crown,1000,Completed
+298,431,8,2024-09-23,30,Root Canal,1500,Completed
+299,219,2,2025-02-22,45,Braces,4000,Completed
+300,308,8,2024-02-02,60,Implant,5000,Completed
+301,88,5,2023-12-17,45,Braces,4000,Completed
+302,158,7,2022-09-19,30,Root Canal,1500,Completed
+303,136,2,2025-02-12,90,Root Canal,1500,Cancelled
+304,196,6,2025-05-19,90,Cleaning,300,Completed
+305,226,8,2023-07-02,45,Root Canal,1500,Completed
+306,289,1,2022-09-20,60,Cleaning,300,Completed
+307,50,2,2022-08-06,45,Implant,5000,Completed
+308,498,10,2025-01-23,60,Implant,5000,Completed
+309,199,9,2024-04-29,45,Filling,250,Completed
+310,480,8,2024-01-29,90,Filling,250,Completed
+311,203,1,2022-10-13,45,Root Canal,1500,Completed
+312,230,3,2024-04-22,45,Braces,4000,Cancelled
+313,65,1,2024-09-24,45,Cleaning,300,Completed
+314,223,4,2022-04-02,90,Braces,4000,No-show
+315,164,2,2024-03-24,45,Implant,5000,Completed
+316,283,6,2022-02-22,30,Root Canal,1500,Completed
+317,448,1,2025-07-27,60,Filling,250,Completed
+318,76,10,2025-08-08,90,Braces,4000,Completed
+319,52,5,2022-04-26,30,Braces,4000,Completed
+320,336,8,2025-06-24,60,Root Canal,1500,Completed
+321,207,3,2024-11-04,90,Braces,4000,Completed
+322,451,6,2022-03-17,90,Braces,4000,Completed
+323,472,5,2025-04-02,45,Braces,4000,Completed
+324,407,5,2022-01-10,60,Braces,4000,Completed
+325,440,2,2023-10-03,60,Whitening,700,Completed
+326,381,8,2022-08-02,45,Cleaning,300,Completed
+327,310,2,2025-08-01,60,Whitening,700,Completed
+328,422,7,2024-09-06,45,Root Canal,1500,Completed
+329,192,1,2022-12-26,90,Implant,5000,Completed
+330,260,7,2022-04-16,45,Braces,4000,Completed
+331,451,10,2025-01-03,45,Implant,5000,Cancelled
+332,427,4,2022-08-23,30,Cleaning,300,Completed
+333,26,6,2022-01-15,30,Cleaning,300,Completed
+334,238,9,2022-12-06,45,Whitening,700,Completed
+335,349,1,2024-02-25,90,Crown,1000,Cancelled
+336,229,3,2023-12-10,45,Whitening,700,Completed
+337,177,3,2023-08-03,90,Filling,250,Completed
+338,47,5,2022-04-04,60,Crown,1000,Completed
+339,438,10,2024-08-17,30,Root Canal,1500,Completed
+340,116,4,2024-09-17,45,Implant,5000,Completed
+341,11,1,2024-11-01,60,Crown,1000,Completed
+342,308,1,2024-08-15,90,Cleaning,300,Completed
+343,483,5,2024-01-21,45,Whitening,700,Completed
+344,437,6,2024-10-21,60,Root Canal,1500,Cancelled
+345,155,9,2024-01-28,90,Whitening,700,Completed
+346,262,6,2022-01-25,90,Filling,250,Completed
+347,247,2,2022-01-11,60,Whitening,700,Completed
+348,442,5,2024-04-06,60,Whitening,700,Completed
+349,457,5,2024-05-06,60,Crown,1000,Completed
+350,124,1,2023-10-01,45,Cleaning,300,Completed
+351,72,1,2022-01-19,90,Crown,1000,Completed
+352,215,7,2022-01-26,90,Whitening,700,Completed
+353,363,10,2024-04-02,90,Crown,1000,Completed
+354,114,9,2025-01-26,45,Whitening,700,Completed
+355,154,3,2023-03-03,90,Crown,1000,Completed
+356,66,5,2024-04-12,45,Whitening,700,Completed
+357,336,2,2023-03-22,45,Crown,1000,Cancelled
+358,447,5,2022-01-27,45,Whitening,700,Completed
+359,191,5,2024-02-20,90,Implant,5000,Cancelled
+360,241,1,2025-06-17,60,Root Canal,1500,Cancelled
+361,257,2,2024-12-20,30,Root Canal,1500,Cancelled
+362,28,3,2024-11-13,90,Filling,250,Completed
+363,292,8,2023-10-31,45,Cleaning,300,Completed
+364,93,2,2025-06-06,45,Whitening,700,Cancelled
+365,91,6,2022-10-06,90,Whitening,700,Completed
+366,108,3,2022-06-16,30,Braces,4000,Completed
+367,400,2,2022-05-30,45,Root Canal,1500,Completed
+368,220,7,2024-03-25,45,Filling,250,Completed
+369,20,9,2022-08-20,90,Root Canal,1500,Completed
+370,8,6,2023-01-10,45,Crown,1000,Completed
+371,321,4,2022-10-26,45,Braces,4000,Completed
+372,160,3,2024-08-20,45,Crown,1000,Cancelled
+373,157,3,2024-03-28,30,Root Canal,1500,Completed
+374,486,5,2023-01-28,30,Implant,5000,Completed
+375,269,6,2025-06-20,90,Crown,1000,Completed
+376,176,8,2023-07-05,90,Crown,1000,No-show
+377,486,7,2023-02-20,60,Implant,5000,Completed
+378,68,4,2025-05-19,30,Cleaning,300,Completed
+379,64,6,2023-09-09,30,Filling,250,Completed
+380,131,9,2022-05-03,30,Root Canal,1500,Cancelled
+381,339,2,2023-08-03,30,Filling,250,No-show
+382,214,8,2023-09-23,30,Braces,4000,Completed
+383,243,3,2023-12-15,90,Braces,4000,Completed
+384,5,5,2024-05-27,45,Crown,1000,Completed
+385,267,5,2023-01-13,90,Crown,1000,Completed
+386,54,9,2024-12-19,45,Root Canal,1500,Completed
+387,55,8,2022-12-17,30,Whitening,700,Completed
+388,135,9,2023-04-11,45,Filling,250,Completed
+389,152,3,2024-11-28,45,Whitening,700,Completed
+390,107,8,2025-07-10,30,Filling,250,Completed
+391,344,2,2025-08-10,60,Cleaning,300,Completed
+392,253,3,2022-05-06,30,Implant,5000,Completed
+393,371,2,2024-10-12,30,Implant,5000,Completed
+394,152,5,2025-08-26,60,Crown,1000,Completed
+395,90,1,2024-10-06,90,Braces,4000,Completed
+396,161,7,2025-03-25,60,Whitening,700,Completed
+397,456,1,2022-02-19,30,Braces,4000,Cancelled
+398,332,3,2022-05-26,30,Implant,5000,Completed
+399,490,10,2023-09-22,60,Whitening,700,Cancelled
+400,418,6,2023-08-13,60,Crown,1000,Completed
+401,493,8,2023-08-09,45,Braces,4000,Completed
+402,436,8,2024-05-08,60,Implant,5000,Completed
+403,86,2,2024-01-10,90,Crown,1000,Cancelled
+404,483,3,2022-03-29,45,Crown,1000,Completed
+405,248,10,2024-09-16,30,Root Canal,1500,Cancelled
+406,399,6,2022-01-15,90,Cleaning,300,Completed
+407,430,3,2024-12-27,30,Implant,5000,Completed
+408,211,8,2022-09-24,90,Root Canal,1500,Completed
+409,161,1,2022-05-09,30,Braces,4000,Completed
+410,266,9,2024-02-16,45,Crown,1000,Cancelled
+411,128,8,2025-08-06,30,Root Canal,1500,Completed
+412,198,3,2023-11-06,60,Crown,1000,Completed
+413,81,9,2024-09-28,30,Braces,4000,Completed
+414,85,2,2025-05-03,90,Implant,5000,Completed
+415,497,5,2023-05-30,90,Whitening,700,Completed
+416,330,7,2024-05-29,30,Filling,250,Completed
+417,236,8,2025-08-25,90,Implant,5000,Completed
+418,229,6,2022-05-29,90,Braces,4000,Cancelled
+419,10,2,2024-03-31,30,Root Canal,1500,Completed
+420,282,1,2022-03-08,90,Root Canal,1500,Completed
+421,317,5,2022-12-23,30,Implant,5000,Completed
+422,487,6,2022-11-25,45,Crown,1000,Completed
+423,115,8,2024-12-11,60,Implant,5000,Completed
+424,308,8,2024-05-30,60,Filling,250,Completed
+425,50,4,2024-01-09,60,Crown,1000,Completed
+426,325,5,2023-02-26,30,Whitening,700,Completed
+427,460,3,2022-03-14,60,Crown,1000,Completed
+428,381,7,2022-04-26,90,Cleaning,300,Completed
+429,97,2,2024-11-29,30,Whitening,700,Completed
+430,401,4,2023-03-12,90,Cleaning,300,Completed
+431,24,10,2024-04-23,60,Braces,4000,Completed
+432,235,10,2024-05-25,30,Implant,5000,Cancelled
+433,377,1,2024-10-19,45,Root Canal,1500,Completed
+434,474,9,2022-02-21,90,Implant,5000,Completed
+435,375,3,2022-10-06,45,Crown,1000,Completed
+436,311,6,2025-08-14,30,Root Canal,1500,Completed
+437,469,4,2023-05-04,90,Root Canal,1500,No-show
+438,497,5,2022-01-25,60,Root Canal,1500,No-show
+439,212,10,2022-11-18,90,Implant,5000,Completed
+440,441,6,2024-06-30,60,Implant,5000,Completed
+441,366,5,2022-08-12,45,Cleaning,300,Completed
+442,364,3,2025-03-14,60,Crown,1000,Completed
+443,181,9,2025-06-28,60,Crown,1000,Completed
+444,342,7,2025-01-12,90,Filling,250,Completed
+445,7,9,2025-06-29,60,Implant,5000,Completed
+446,28,1,2023-09-11,30,Braces,4000,Completed
+447,83,5,2022-04-30,45,Whitening,700,Completed
+448,354,5,2023-04-10,60,Cleaning,300,Completed
+449,184,8,2022-09-10,45,Implant,5000,Completed
+450,379,9,2024-05-26,30,Filling,250,Cancelled
+451,200,4,2023-01-09,45,Crown,1000,Completed
+452,475,7,2024-05-30,60,Crown,1000,Completed
+453,500,6,2025-07-20,90,Root Canal,1500,No-show
+454,104,10,2025-08-12,30,Braces,4000,Completed
+455,325,6,2023-08-28,90,Implant,5000,Completed
+456,100,5,2024-11-17,45,Implant,5000,Completed
+457,39,3,2024-04-19,90,Cleaning,300,No-show
+458,194,1,2023-05-31,45,Crown,1000,Completed
+459,67,3,2023-08-20,90,Whitening,700,Completed
+460,364,3,2025-03-19,60,Braces,4000,Completed
+461,306,1,2025-02-23,30,Cleaning,300,Cancelled
+462,282,6,2022-08-06,60,Root Canal,1500,Completed
+463,270,4,2025-05-12,30,Implant,5000,Completed
+464,259,3,2024-12-06,45,Filling,250,Completed
+465,48,6,2025-01-29,90,Filling,250,Completed
+466,170,6,2022-05-02,45,Cleaning,300,Completed
+467,317,9,2024-02-17,60,Cleaning,300,No-show
+468,333,1,2025-03-04,90,Filling,250,Completed
+469,124,10,2023-06-22,30,Crown,1000,Completed
+470,165,7,2022-03-25,45,Braces,4000,Completed
+471,371,5,2022-06-01,30,Root Canal,1500,Completed
+472,192,9,2023-11-10,30,Filling,250,Completed
+473,460,4,2022-12-27,90,Root Canal,1500,Completed
+474,50,3,2025-07-26,60,Filling,250,Completed
+475,344,4,2022-04-29,30,Crown,1000,Completed
+476,276,7,2023-06-14,90,Implant,5000,Completed
+477,13,8,2024-07-29,30,Crown,1000,Completed
+478,28,3,2025-04-09,60,Braces,4000,Completed
+479,421,4,2024-08-11,60,Filling,250,Completed
+480,323,7,2024-07-14,60,Root Canal,1500,Completed
+481,345,2,2023-09-09,90,Whitening,700,Completed
+482,33,10,2025-04-16,30,Crown,1000,Completed
+483,184,9,2023-05-23,30,Crown,1000,Completed
+484,155,10,2022-02-16,30,Whitening,700,Completed
+485,225,7,2024-09-12,30,Whitening,700,Completed
+486,243,3,2023-03-01,90,Implant,5000,Completed
+487,408,9,2025-05-02,45,Cleaning,300,Completed
+488,347,6,2023-12-01,60,Crown,1000,Completed
+489,73,2,2024-02-02,30,Filling,250,Cancelled
+490,202,9,2022-12-21,30,Braces,4000,Completed
+491,380,6,2023-07-07,30,Whitening,700,Completed
+492,436,9,2024-05-09,45,Root Canal,1500,Cancelled
+493,316,5,2023-08-07,45,Cleaning,300,Completed
+494,410,10,2023-11-02,45,Braces,4000,Completed
+495,282,8,2022-10-16,30,Implant,5000,Completed
+496,129,2,2024-11-21,30,Whitening,700,Completed
+497,488,6,2024-06-29,45,Crown,1000,Completed
+498,121,2,2024-10-23,60,Cleaning,300,Completed
+499,100,6,2023-08-14,60,Filling,250,Completed
+500,338,5,2022-05-14,90,Root Canal,1500,Completed
+501,414,6,2025-04-14,45,Filling,250,Completed
+502,127,4,2024-08-18,90,Cleaning,300,Completed
+503,69,6,2023-04-04,90,Whitening,700,Completed
+504,397,5,2025-05-24,90,Root Canal,1500,Completed
+505,331,10,2023-01-18,90,Filling,250,Completed
+506,424,3,2025-01-12,30,Implant,5000,Completed
+507,321,2,2022-04-25,45,Whitening,700,Completed
+508,324,1,2022-05-08,30,Braces,4000,Completed
+509,465,1,2023-02-21,90,Implant,5000,Completed
+510,277,8,2022-08-28,60,Filling,250,Cancelled
+511,457,10,2023-08-14,45,Whitening,700,Completed
+512,262,2,2025-01-10,60,Cleaning,300,Completed
+513,340,4,2025-05-02,90,Whitening,700,Completed
+514,229,3,2024-09-11,45,Implant,5000,Completed
+515,338,3,2022-08-28,45,Filling,250,Cancelled
+516,390,8,2025-02-23,90,Whitening,700,Completed
+517,120,1,2023-08-29,45,Braces,4000,Completed
+518,185,7,2023-05-07,45,Filling,250,Cancelled
+519,21,6,2023-07-15,90,Root Canal,1500,Cancelled
+520,325,5,2022-06-15,30,Crown,1000,No-show
+521,90,7,2022-05-23,60,Filling,250,Completed
+522,460,2,2022-01-09,90,Whitening,700,Completed
+523,115,9,2023-04-24,60,Root Canal,1500,No-show
+524,177,8,2023-11-22,90,Whitening,700,Completed
+525,452,3,2023-07-14,90,Filling,250,Completed
+526,264,5,2025-03-28,90,Cleaning,300,Completed
+527,186,10,2023-02-24,45,Cleaning,300,Completed
+528,416,6,2022-06-08,30,Crown,1000,Completed
+529,246,4,2022-07-25,30,Root Canal,1500,Completed
+530,12,4,2022-05-16,45,Crown,1000,Completed
+531,83,3,2022-10-19,30,Cleaning,300,Completed
+532,86,5,2023-11-01,30,Filling,250,Completed
+533,307,10,2023-11-29,45,Filling,250,No-show
+534,421,5,2024-05-15,30,Crown,1000,Completed
+535,242,8,2024-05-11,30,Cleaning,300,Completed
+536,308,3,2024-03-07,45,Cleaning,300,Completed
+537,136,3,2023-09-26,45,Filling,250,Completed
+538,36,4,2022-06-10,60,Root Canal,1500,Completed
+539,9,4,2022-02-10,90,Root Canal,1500,Completed
+540,50,3,2022-05-20,90,Implant,5000,Completed
+541,450,9,2023-07-04,90,Filling,250,Completed
+542,67,10,2024-05-10,30,Braces,4000,Completed
+543,221,9,2022-05-25,30,Implant,5000,Completed
+544,358,9,2024-07-16,90,Whitening,700,Cancelled
+545,247,7,2024-07-18,90,Cleaning,300,Cancelled
+546,465,10,2025-05-03,60,Filling,250,Completed
+547,245,4,2023-05-19,30,Root Canal,1500,Completed
+548,279,7,2023-08-22,30,Whitening,700,Completed
+549,381,1,2022-01-20,60,Cleaning,300,Completed
+550,336,4,2023-03-30,30,Filling,250,Completed
+551,80,7,2023-10-05,60,Root Canal,1500,Completed
+552,217,10,2023-08-26,60,Whitening,700,Cancelled
+553,349,7,2025-04-25,60,Filling,250,Completed
+554,286,8,2022-05-12,45,Root Canal,1500,Completed
+555,248,5,2025-01-31,45,Whitening,700,Completed
+556,362,7,2024-05-19,60,Filling,250,Completed
+557,61,4,2023-01-13,45,Implant,5000,Cancelled
+558,83,2,2024-06-07,90,Implant,5000,Completed
+559,174,9,2024-03-20,45,Filling,250,Completed
+560,326,1,2022-09-21,30,Cleaning,300,Completed
+561,475,10,2024-11-30,30,Implant,5000,Completed
+562,114,6,2023-08-15,90,Braces,4000,Completed
+563,197,7,2022-09-21,30,Filling,250,Completed
+564,30,3,2022-08-04,60,Crown,1000,No-show
+565,436,9,2023-02-22,90,Root Canal,1500,Completed
+566,307,9,2023-04-13,60,Cleaning,300,Completed
+567,19,6,2023-02-21,45,Filling,250,Completed
+568,81,2,2024-02-06,45,Crown,1000,Completed
+569,343,7,2022-08-15,60,Implant,5000,Completed
+570,8,2,2022-04-09,90,Filling,250,Completed
+571,425,9,2022-09-17,30,Filling,250,Completed
+572,142,4,2023-11-07,60,Whitening,700,No-show
+573,295,1,2023-03-05,45,Root Canal,1500,Cancelled
+574,55,9,2023-10-17,60,Cleaning,300,Completed
+575,485,2,2023-04-11,30,Filling,250,Completed
+576,295,5,2024-01-23,60,Filling,250,Completed
+577,395,4,2025-04-30,90,Root Canal,1500,Completed
+578,236,10,2022-04-30,60,Implant,5000,Completed
+579,35,7,2023-07-15,30,Root Canal,1500,Completed
+580,410,6,2023-01-27,45,Crown,1000,Completed
+581,5,5,2023-01-19,90,Whitening,700,Completed
+582,345,6,2025-01-24,45,Whitening,700,Completed
+583,244,6,2024-08-28,30,Filling,250,Cancelled
+584,138,3,2024-02-10,60,Cleaning,300,Cancelled
+585,121,4,2024-07-11,45,Root Canal,1500,Completed
+586,428,4,2024-08-15,60,Cleaning,300,Completed
+587,62,2,2022-10-31,60,Cleaning,300,Completed
+588,439,9,2023-12-13,90,Filling,250,Completed
+589,318,6,2022-06-16,30,Implant,5000,Completed
+590,252,3,2022-07-30,90,Filling,250,Cancelled
+591,296,3,2023-04-19,60,Root Canal,1500,Completed
+592,245,9,2022-01-11,30,Filling,250,Completed
+593,441,3,2023-09-07,30,Filling,250,Completed
+594,236,6,2023-06-01,90,Braces,4000,Completed
+595,195,10,2025-07-31,30,Braces,4000,Completed
+596,442,5,2024-08-21,30,Whitening,700,Completed
+597,138,8,2023-08-14,45,Filling,250,Completed
+598,218,4,2025-06-03,60,Whitening,700,Completed
+599,187,7,2023-05-27,90,Crown,1000,Completed
+600,68,10,2023-11-15,60,Root Canal,1500,Completed
+601,139,4,2023-06-04,45,Implant,5000,Completed
+602,75,3,2023-10-31,90,Implant,5000,Completed
+603,216,8,2025-06-20,90,Implant,5000,Completed
+604,274,6,2025-07-03,45,Implant,5000,Completed
+605,440,10,2025-08-28,90,Whitening,700,Completed
+606,84,1,2024-10-08,30,Root Canal,1500,Completed
+607,430,2,2024-07-12,45,Implant,5000,Completed
+608,185,6,2022-07-31,90,Crown,1000,Completed
+609,63,6,2023-04-12,60,Whitening,700,Completed
+610,333,9,2023-05-14,45,Filling,250,Completed
+611,167,9,2024-07-26,45,Implant,5000,Completed
+612,456,2,2024-12-16,90,Implant,5000,Completed
+613,324,3,2022-11-09,90,Filling,250,Completed
+614,173,7,2024-01-15,45,Crown,1000,Completed
+615,41,3,2023-05-04,90,Implant,5000,Cancelled
+616,335,5,2022-10-03,60,Cleaning,300,Completed
+617,139,8,2023-09-11,60,Filling,250,Completed
+618,495,8,2023-05-11,60,Crown,1000,Completed
+619,12,3,2023-03-29,90,Cleaning,300,Completed
+620,381,2,2025-02-15,45,Crown,1000,Completed
+621,49,2,2024-12-15,45,Cleaning,300,Completed
+622,395,7,2024-09-10,90,Filling,250,Completed
+623,80,2,2024-02-02,30,Braces,4000,Completed
+624,378,5,2024-06-13,90,Whitening,700,Completed
+625,270,3,2025-04-29,90,Crown,1000,Completed
+626,441,6,2023-01-12,30,Braces,4000,Completed
+627,277,5,2023-05-22,90,Root Canal,1500,No-show
+628,358,9,2023-08-08,90,Cleaning,300,No-show
+629,324,10,2023-03-12,45,Filling,250,Completed
+630,274,5,2025-06-22,90,Filling,250,Completed
+631,413,2,2025-05-05,60,Root Canal,1500,Completed
+632,134,3,2023-09-03,90,Whitening,700,Completed
+633,418,3,2023-07-22,60,Braces,4000,Completed
+634,5,8,2022-06-26,60,Whitening,700,Completed
+635,221,5,2024-05-25,90,Whitening,700,Completed
+636,192,4,2022-11-07,45,Implant,5000,Completed
+637,128,3,2024-07-08,90,Filling,250,Completed
+638,135,2,2024-04-27,90,Implant,5000,Completed
+639,392,10,2022-10-07,90,Crown,1000,Completed
+640,273,5,2024-11-25,60,Whitening,700,Completed
+641,94,3,2025-04-07,90,Cleaning,300,Cancelled
+642,317,8,2024-05-04,60,Braces,4000,Completed
+643,97,6,2022-02-11,60,Crown,1000,Completed
+644,274,1,2025-02-03,30,Cleaning,300,Completed
+645,65,8,2023-12-19,45,Braces,4000,Completed
+646,8,8,2025-01-05,30,Cleaning,300,Completed
+647,403,8,2022-11-22,45,Whitening,700,Completed
+648,17,6,2023-11-13,60,Root Canal,1500,Completed
+649,75,1,2025-05-24,30,Implant,5000,Completed
+650,279,8,2023-03-29,60,Implant,5000,Completed
+651,129,7,2025-07-15,45,Cleaning,300,Cancelled
+652,366,4,2024-12-12,30,Braces,4000,No-show
+653,127,1,2022-04-18,90,Implant,5000,No-show
+654,49,9,2025-06-26,45,Root Canal,1500,Completed
+655,493,5,2025-08-09,45,Root Canal,1500,Completed
+656,22,9,2025-05-21,60,Cleaning,300,Completed
+657,153,4,2025-05-20,30,Whitening,700,Completed
+658,112,2,2023-09-28,60,Braces,4000,Cancelled
+659,8,3,2024-11-11,45,Crown,1000,Completed
+660,405,4,2024-02-15,60,Filling,250,Completed
+661,354,8,2022-08-05,30,Braces,4000,Completed
+662,128,3,2024-09-10,45,Whitening,700,Completed
+663,174,1,2023-04-16,90,Braces,4000,Completed
+664,360,9,2023-01-11,30,Whitening,700,Completed
+665,163,9,2023-01-28,30,Cleaning,300,Completed
+666,376,4,2024-10-20,60,Implant,5000,Cancelled
+667,371,3,2022-08-28,30,Crown,1000,Completed
+668,225,9,2025-01-16,60,Braces,4000,Completed
+669,98,10,2023-10-20,60,Filling,250,Completed
+670,375,8,2025-05-10,45,Filling,250,Completed
+671,469,9,2023-08-09,60,Implant,5000,Completed
+672,231,5,2022-04-25,45,Braces,4000,Completed
+673,1,9,2023-11-29,60,Filling,250,Completed
+674,10,10,2024-07-17,90,Crown,1000,Completed
+675,165,2,2024-01-15,60,Implant,5000,Completed
+676,255,9,2024-06-23,90,Cleaning,300,Completed
+677,210,6,2023-09-15,45,Filling,250,Completed
+678,35,1,2024-04-10,30,Braces,4000,Completed
+679,104,2,2024-02-26,45,Cleaning,300,Cancelled
+680,293,7,2024-12-10,90,Cleaning,300,Completed
+681,303,5,2023-10-12,90,Filling,250,Completed
+682,368,2,2024-04-24,30,Whitening,700,Completed
+683,476,2,2022-02-27,30,Cleaning,300,Completed
+684,185,9,2025-05-13,90,Implant,5000,Completed
+685,363,1,2023-07-13,90,Implant,5000,Completed
+686,37,5,2024-12-25,60,Filling,250,Completed
+687,50,2,2025-06-15,30,Cleaning,300,No-show
+688,99,9,2024-04-14,45,Filling,250,Completed
+689,92,9,2024-07-11,45,Filling,250,Completed
+690,327,10,2024-09-18,90,Crown,1000,Completed
+691,341,7,2022-05-13,60,Crown,1000,Completed
+692,282,7,2022-06-19,30,Cleaning,300,Completed
+693,308,8,2025-04-09,60,Crown,1000,Completed
+694,167,6,2023-01-21,60,Whitening,700,Completed
+695,423,6,2024-10-18,90,Implant,5000,Completed
+696,193,9,2024-10-29,45,Filling,250,Completed
+697,230,7,2023-07-06,60,Whitening,700,No-show
+698,146,10,2022-09-16,30,Crown,1000,Completed
+699,456,5,2024-10-02,30,Filling,250,Completed
+700,110,6,2024-08-09,30,Whitening,700,No-show
+701,354,5,2022-03-10,30,Implant,5000,Completed
+702,183,3,2024-05-24,45,Braces,4000,Completed
+703,299,4,2024-09-29,45,Whitening,700,Completed
+704,48,10,2024-11-18,45,Whitening,700,Completed
+705,376,2,2024-10-01,90,Filling,250,Cancelled
+706,250,10,2023-09-13,60,Implant,5000,Completed
+707,20,10,2025-03-15,30,Filling,250,Completed
+708,472,6,2023-05-31,90,Braces,4000,Completed
+709,477,2,2025-05-21,60,Implant,5000,Completed
+710,309,1,2023-10-31,45,Crown,1000,Completed
+711,22,6,2022-06-14,90,Braces,4000,Completed
+712,114,3,2022-01-17,45,Whitening,700,Completed
+713,202,8,2022-06-03,30,Crown,1000,Completed
+714,403,7,2023-02-06,30,Cleaning,300,Completed
+715,244,10,2022-12-11,45,Cleaning,300,Completed
+716,44,7,2024-03-04,30,Filling,250,Completed
+717,391,3,2025-03-06,90,Implant,5000,Completed
+718,203,10,2024-03-16,90,Filling,250,Completed
+719,377,9,2024-05-16,45,Filling,250,Completed
+720,398,7,2024-06-20,45,Cleaning,300,Completed
+721,46,2,2024-12-04,60,Crown,1000,Cancelled
+722,98,6,2024-06-12,90,Root Canal,1500,Completed
+723,395,5,2022-12-10,60,Filling,250,Completed
+724,412,8,2023-11-24,45,Whitening,700,Completed
+725,419,4,2023-08-05,45,Root Canal,1500,Completed
+726,388,2,2023-08-31,45,Crown,1000,Completed
+727,486,10,2023-12-21,30,Crown,1000,Completed
+728,148,1,2025-04-14,45,Implant,5000,Completed
+729,157,8,2024-11-21,60,Crown,1000,Completed
+730,379,9,2024-07-03,90,Braces,4000,Completed
+731,385,5,2024-12-08,45,Cleaning,300,Completed
+732,73,1,2024-02-17,90,Filling,250,Completed
+733,270,1,2022-08-23,90,Filling,250,Cancelled
+734,103,10,2023-06-20,60,Cleaning,300,Completed
+735,484,1,2022-02-08,60,Braces,4000,Completed
+736,340,6,2024-01-20,30,Root Canal,1500,Completed
+737,453,7,2022-06-12,30,Braces,4000,Completed
+738,364,2,2023-04-04,45,Root Canal,1500,Completed
+739,273,2,2023-10-09,60,Root Canal,1500,Cancelled
+740,235,9,2022-05-14,45,Cleaning,300,Completed
+741,272,5,2022-06-30,30,Braces,4000,Completed
+742,81,1,2025-07-15,60,Root Canal,1500,Completed
+743,321,5,2025-02-08,60,Crown,1000,Completed
+744,32,5,2022-08-09,45,Filling,250,Completed
+745,484,9,2023-06-26,90,Implant,5000,No-show
+746,460,7,2023-04-30,60,Cleaning,300,Completed
+747,267,10,2023-06-17,45,Braces,4000,Completed
+748,79,7,2023-12-09,45,Root Canal,1500,Completed
+749,278,3,2025-05-03,60,Filling,250,Completed
+750,278,4,2022-11-18,45,Crown,1000,Completed
+751,461,9,2024-03-20,45,Whitening,700,Completed
+752,500,3,2024-01-21,45,Root Canal,1500,No-show
+753,273,2,2023-06-26,45,Whitening,700,Completed
+754,75,1,2024-01-10,45,Whitening,700,Completed
+755,156,8,2022-06-01,60,Root Canal,1500,No-show
+756,55,3,2023-11-12,60,Cleaning,300,Completed
+757,314,10,2025-01-26,45,Braces,4000,Completed
+758,119,10,2024-12-18,60,Filling,250,Completed
+759,184,2,2023-12-04,45,Cleaning,300,Completed
+760,310,8,2023-05-11,90,Cleaning,300,Completed
+761,252,8,2022-04-15,60,Cleaning,300,Cancelled
+762,17,7,2023-04-12,45,Cleaning,300,Completed
+763,114,4,2022-03-11,30,Whitening,700,No-show
+764,489,8,2025-06-12,45,Braces,4000,Completed
+765,235,4,2025-01-09,90,Crown,1000,Completed
+766,312,7,2022-06-28,90,Root Canal,1500,Completed
+767,381,10,2022-02-05,60,Root Canal,1500,Completed
+768,234,1,2025-08-12,30,Filling,250,Completed
+769,377,1,2023-06-17,45,Filling,250,Completed
+770,493,1,2024-10-03,90,Filling,250,Completed
+771,453,5,2022-06-19,45,Whitening,700,Completed
+772,151,10,2024-11-17,60,Root Canal,1500,Completed
+773,73,8,2025-05-27,30,Crown,1000,Completed
+774,58,3,2022-09-13,90,Braces,4000,Completed
+775,231,1,2025-02-24,45,Root Canal,1500,Completed
+776,365,4,2023-01-14,45,Root Canal,1500,Completed
+777,355,3,2024-03-12,90,Braces,4000,Completed
+778,231,6,2022-09-29,30,Braces,4000,Completed
+779,373,9,2024-05-07,30,Filling,250,Completed
+780,23,3,2022-09-06,45,Root Canal,1500,Completed
+781,442,3,2023-05-30,60,Filling,250,Cancelled
+782,394,1,2024-05-19,45,Implant,5000,Completed
+783,394,8,2023-10-25,90,Whitening,700,Completed
+784,461,3,2023-12-19,60,Crown,1000,Completed
+785,130,1,2022-12-27,45,Braces,4000,Completed
+786,279,1,2025-05-24,90,Root Canal,1500,Cancelled
+787,338,8,2023-09-22,90,Cleaning,300,Completed
+788,308,10,2024-09-05,90,Root Canal,1500,Completed
+789,143,10,2022-10-14,30,Cleaning,300,Cancelled
+790,29,6,2022-10-17,45,Braces,4000,Completed
+791,342,10,2024-09-21,30,Cleaning,300,Cancelled
+792,26,2,2024-10-18,60,Whitening,700,Cancelled
+793,146,10,2023-11-03,90,Cleaning,300,Completed
+794,185,1,2023-09-07,45,Root Canal,1500,Completed
+795,189,7,2022-02-15,30,Implant,5000,Completed
+796,282,2,2025-02-19,30,Implant,5000,Completed
+797,356,5,2024-08-11,60,Root Canal,1500,Completed
+798,108,4,2022-11-03,60,Filling,250,Completed
+799,323,9,2023-11-30,30,Braces,4000,Completed
+800,310,5,2024-07-08,30,Root Canal,1500,Completed
+801,133,9,2023-10-30,90,Filling,250,Completed
+802,255,9,2023-08-28,60,Cleaning,300,Completed
+803,453,10,2022-01-07,90,Root Canal,1500,Completed
+804,100,1,2024-12-30,45,Crown,1000,Completed
+805,408,2,2022-11-30,30,Braces,4000,Completed
+806,213,7,2022-11-16,45,Implant,5000,Completed
+807,413,4,2023-03-09,30,Whitening,700,Completed
+808,145,5,2025-03-14,30,Crown,1000,Completed
+809,282,6,2024-12-29,30,Whitening,700,Completed
+810,175,7,2025-06-10,30,Braces,4000,Completed
+811,170,6,2025-05-21,30,Implant,5000,Completed
+812,331,3,2022-04-08,90,Root Canal,1500,Completed
+813,457,9,2024-06-15,90,Cleaning,300,Completed
+814,212,1,2022-06-08,60,Root Canal,1500,Completed
+815,162,9,2025-05-26,60,Filling,250,Completed
+816,170,6,2024-04-14,30,Cleaning,300,Completed
+817,16,6,2022-10-18,30,Cleaning,300,Completed
+818,85,10,2023-07-23,90,Crown,1000,Completed
+819,443,5,2023-05-22,90,Cleaning,300,Completed
+820,212,2,2022-11-03,60,Crown,1000,Completed
+821,425,5,2023-12-12,90,Cleaning,300,Completed
+822,58,6,2022-06-27,45,Filling,250,Completed
+823,48,8,2023-02-12,30,Implant,5000,Completed
+824,257,3,2024-11-07,30,Implant,5000,Completed
+825,376,9,2024-01-31,45,Whitening,700,Cancelled
+826,394,2,2024-03-30,60,Implant,5000,Completed
+827,236,7,2024-09-19,45,Cleaning,300,Completed
+828,23,10,2023-05-02,30,Braces,4000,Completed
+829,24,2,2024-07-16,30,Whitening,700,Completed
+830,160,4,2023-08-27,60,Braces,4000,Completed
+831,142,9,2024-08-07,60,Cleaning,300,Completed
+832,61,5,2023-09-02,60,Implant,5000,Completed
+833,8,10,2024-06-30,45,Cleaning,300,Completed
+834,282,6,2022-06-27,30,Cleaning,300,Completed
+835,412,5,2023-06-25,60,Cleaning,300,Cancelled
+836,314,6,2023-07-01,45,Cleaning,300,Completed
+837,242,1,2025-08-06,90,Braces,4000,Completed
+838,219,7,2023-12-13,30,Root Canal,1500,Completed
+839,304,8,2024-08-17,45,Crown,1000,Completed
+840,102,9,2022-09-26,60,Whitening,700,Completed
+841,291,3,2025-06-18,30,Implant,5000,Completed
+842,358,8,2024-11-12,30,Implant,5000,Completed
+843,330,8,2025-01-01,30,Root Canal,1500,Completed
+844,74,10,2025-05-28,90,Cleaning,300,Cancelled
+845,359,6,2023-04-08,60,Whitening,700,Completed
+846,34,8,2024-08-12,60,Root Canal,1500,Completed
+847,434,3,2024-07-05,30,Whitening,700,Completed
+848,295,3,2022-05-12,60,Implant,5000,Completed
+849,408,2,2024-11-10,30,Root Canal,1500,Completed
+850,406,5,2022-07-28,60,Filling,250,Completed
+851,123,10,2023-05-02,90,Root Canal,1500,Completed
+852,247,7,2022-07-03,45,Filling,250,Completed
+853,356,10,2023-01-06,30,Whitening,700,Completed
+854,291,6,2023-04-20,90,Implant,5000,No-show
+855,40,10,2022-07-01,45,Cleaning,300,Completed
+856,238,6,2022-10-12,90,Braces,4000,Completed
+857,158,7,2023-08-03,30,Implant,5000,Completed
+858,417,10,2024-12-13,30,Filling,250,Completed
+859,339,1,2022-08-08,90,Whitening,700,Completed
+860,455,10,2024-03-04,30,Cleaning,300,Completed
+861,77,8,2023-08-27,30,Implant,5000,Completed
+862,229,4,2023-10-12,60,Root Canal,1500,Completed
+863,154,10,2024-07-15,45,Crown,1000,Cancelled
+864,469,6,2022-08-03,60,Root Canal,1500,Completed
+865,262,7,2024-06-11,30,Filling,250,Completed
+866,190,9,2023-08-20,45,Implant,5000,Completed
+867,421,6,2023-10-20,30,Braces,4000,Completed
+868,16,4,2022-10-16,30,Implant,5000,Completed
+869,321,6,2024-01-27,90,Crown,1000,Completed
+870,280,4,2024-09-14,90,Root Canal,1500,Completed
+871,285,7,2024-04-14,45,Root Canal,1500,Completed
+872,148,3,2024-12-13,60,Implant,5000,Completed
+873,9,3,2024-09-29,45,Braces,4000,Completed
+874,70,2,2022-09-27,90,Crown,1000,Completed
+875,441,8,2024-05-12,45,Crown,1000,Completed
+876,261,7,2022-09-17,90,Filling,250,Completed
+877,96,7,2024-01-31,90,Root Canal,1500,Completed
+878,375,4,2023-03-25,30,Filling,250,Completed
+879,296,6,2022-08-06,60,Root Canal,1500,Cancelled
+880,361,6,2022-10-18,30,Braces,4000,Completed
+881,354,2,2023-05-04,30,Filling,250,Completed
+882,440,5,2025-07-31,45,Crown,1000,Completed
+883,456,10,2023-12-02,90,Filling,250,Completed
+884,380,2,2024-08-20,30,Cleaning,300,Completed
+885,176,9,2022-03-25,60,Filling,250,Completed
+886,464,8,2023-07-12,30,Root Canal,1500,Completed
+887,409,5,2022-01-15,60,Root Canal,1500,Completed
+888,473,10,2024-01-23,60,Cleaning,300,Completed
+889,134,1,2022-08-01,60,Crown,1000,Completed
+890,27,5,2022-10-31,90,Filling,250,Completed
+891,65,9,2025-06-20,30,Whitening,700,Completed
+892,130,3,2023-08-20,30,Implant,5000,Completed
+893,8,2,2024-05-22,60,Whitening,700,Cancelled
+894,338,8,2024-02-25,45,Filling,250,Completed
+895,401,4,2024-10-11,60,Implant,5000,Completed
+896,442,1,2024-02-08,90,Cleaning,300,Completed
+897,305,3,2023-09-28,60,Braces,4000,No-show
+898,395,7,2024-11-29,90,Implant,5000,No-show
+899,327,3,2024-02-03,45,Crown,1000,Completed
+900,177,1,2023-10-08,45,Filling,250,Completed
+901,27,3,2025-01-08,60,Implant,5000,Completed
+902,244,9,2025-07-28,90,Root Canal,1500,Completed
+903,200,8,2023-11-21,45,Root Canal,1500,Completed
+904,223,1,2024-01-30,60,Cleaning,300,Completed
+905,348,6,2022-09-17,60,Implant,5000,Completed
+906,327,6,2022-05-09,30,Braces,4000,Cancelled
+907,440,5,2024-05-28,90,Filling,250,Cancelled
+908,51,5,2022-02-17,60,Whitening,700,Completed
+909,384,4,2025-05-21,90,Root Canal,1500,Completed
+910,354,3,2025-03-28,45,Filling,250,Completed
+911,5,2,2022-12-09,60,Filling,250,Completed
+912,54,8,2023-03-30,30,Root Canal,1500,Completed
+913,129,4,2022-02-20,60,Cleaning,300,Completed
+914,30,10,2023-03-03,30,Braces,4000,Completed
+915,363,2,2022-12-16,45,Filling,250,Completed
+916,193,10,2024-04-15,30,Implant,5000,Completed
+917,130,5,2023-03-25,45,Braces,4000,Completed
+918,328,8,2022-09-19,90,Crown,1000,Cancelled
+919,463,6,2025-04-27,60,Implant,5000,Completed
+920,142,1,2023-12-12,60,Cleaning,300,Completed
+921,31,5,2024-05-28,90,Root Canal,1500,Completed
+922,252,4,2025-02-27,60,Cleaning,300,Completed
+923,56,3,2025-04-15,90,Cleaning,300,Completed
+924,55,8,2025-04-04,90,Cleaning,300,Completed
+925,37,10,2024-02-09,60,Braces,4000,Completed
+926,460,8,2024-05-03,60,Implant,5000,Completed
+927,478,1,2024-03-04,45,Crown,1000,Completed
+928,169,7,2022-06-25,90,Whitening,700,Completed
+929,395,8,2024-06-08,30,Filling,250,Completed
+930,373,2,2022-06-27,90,Root Canal,1500,Completed
+931,353,8,2023-02-21,45,Braces,4000,Completed
+932,184,6,2025-04-19,30,Filling,250,Completed
+933,491,2,2024-04-23,60,Root Canal,1500,Completed
+934,175,2,2025-07-02,60,Filling,250,Cancelled
+935,332,4,2023-07-24,90,Implant,5000,Completed
+936,197,4,2024-04-22,45,Filling,250,Completed
+937,55,6,2025-07-01,60,Crown,1000,Completed
+938,225,4,2025-03-21,90,Braces,4000,Cancelled
+939,369,10,2022-03-06,45,Braces,4000,Completed
+940,406,9,2025-03-26,45,Root Canal,1500,Completed
+941,428,8,2025-01-21,60,Root Canal,1500,Completed
+942,173,1,2023-11-17,30,Braces,4000,Completed
+943,335,9,2024-04-28,90,Braces,4000,Completed
+944,275,3,2022-12-06,90,Crown,1000,Cancelled
+945,73,8,2023-10-23,45,Braces,4000,Completed
+946,317,1,2022-06-09,30,Root Canal,1500,Cancelled
+947,8,3,2025-02-17,45,Crown,1000,Completed
+948,50,8,2025-07-13,30,Whitening,700,Completed
+949,419,2,2024-10-12,45,Implant,5000,Completed
+950,316,4,2025-03-13,30,Root Canal,1500,Completed
+951,173,7,2023-01-20,30,Implant,5000,Completed
+952,295,9,2023-04-08,60,Braces,4000,No-show
+953,407,4,2022-02-20,45,Whitening,700,Completed
+954,33,2,2023-11-30,30,Filling,250,Completed
+955,87,6,2023-02-13,60,Cleaning,300,Completed
+956,298,1,2023-06-26,45,Root Canal,1500,Completed
+957,324,10,2025-06-22,45,Braces,4000,Completed
+958,451,8,2022-05-16,90,Implant,5000,Completed
+959,475,2,2023-11-14,30,Braces,4000,Completed
+960,406,8,2022-07-02,60,Root Canal,1500,Completed
+961,139,9,2025-04-19,45,Cleaning,300,Completed
+962,90,10,2025-06-15,90,Root Canal,1500,Completed
+963,256,10,2023-01-04,30,Filling,250,Completed
+964,155,6,2022-11-23,30,Crown,1000,Completed
+965,99,2,2025-06-13,90,Braces,4000,Completed
+966,390,9,2025-02-19,30,Filling,250,Completed
+967,338,4,2024-07-02,45,Root Canal,1500,Completed
+968,408,3,2024-12-06,60,Braces,4000,Completed
+969,344,1,2023-06-29,90,Root Canal,1500,Completed
+970,108,7,2025-08-30,30,Crown,1000,Completed
+971,456,8,2025-01-09,60,Whitening,700,Completed
+972,474,9,2024-08-06,30,Braces,4000,Completed
+973,249,9,2024-09-09,45,Cleaning,300,Completed
+974,370,8,2023-10-28,30,Braces,4000,Cancelled
+975,347,6,2022-09-15,60,Root Canal,1500,Completed
+976,117,2,2024-08-15,45,Implant,5000,Completed
+977,103,7,2022-08-05,45,Crown,1000,Completed
+978,249,1,2025-05-04,45,Braces,4000,Completed
+979,313,8,2022-11-17,90,Cleaning,300,Completed
+980,235,4,2025-06-17,45,Root Canal,1500,Completed
+981,66,1,2022-11-18,60,Whitening,700,Completed
+982,437,8,2025-06-05,30,Whitening,700,Completed
+983,176,4,2022-04-03,90,Root Canal,1500,Completed
+984,407,10,2024-06-04,60,Filling,250,Completed
+985,438,4,2023-06-29,45,Filling,250,No-show
+986,251,4,2024-04-06,30,Root Canal,1500,Cancelled
+987,8,7,2023-03-13,90,Implant,5000,Completed
+988,297,4,2024-07-16,45,Cleaning,300,Completed
+989,214,1,2024-04-16,45,Filling,250,Cancelled
+990,259,1,2022-09-19,30,Root Canal,1500,Completed
+991,415,2,2023-05-18,90,Filling,250,Completed
+992,286,1,2024-12-29,90,Root Canal,1500,Completed
+993,152,4,2023-03-31,90,Cleaning,300,Completed
+994,157,3,2023-03-26,30,Braces,4000,Completed
+995,299,1,2024-06-08,90,Implant,5000,Completed
+996,448,7,2023-02-20,90,Root Canal,1500,Completed
+997,321,8,2025-08-25,45,Implant,5000,Cancelled
+998,198,6,2024-03-10,30,Implant,5000,Completed
+999,139,10,2024-11-21,30,Whitening,700,Completed
+1000,318,6,2025-06-20,45,Implant,5000,Completed
+1001,346,6,2022-05-28,30,Filling,250,Cancelled
+1002,239,10,2022-07-30,30,Braces,4000,Completed
+1003,332,9,2025-03-11,30,Whitening,700,Completed
+1004,105,3,2025-05-05,30,Filling,250,Completed
+1005,333,8,2023-10-02,60,Cleaning,300,Completed
+1006,116,6,2022-04-03,45,Implant,5000,Completed
+1007,217,5,2023-03-07,60,Whitening,700,Completed
+1008,232,8,2024-10-15,30,Braces,4000,Completed
+1009,348,9,2022-07-17,30,Root Canal,1500,Completed
+1010,410,2,2024-12-25,60,Root Canal,1500,Completed
+1011,201,3,2022-07-26,45,Root Canal,1500,Completed
+1012,142,2,2023-01-23,60,Braces,4000,Completed
+1013,105,9,2022-08-16,45,Root Canal,1500,Completed
+1014,350,9,2025-01-10,30,Whitening,700,Completed
+1015,228,1,2023-05-16,45,Root Canal,1500,Completed
+1016,447,4,2025-07-11,60,Cleaning,300,Completed
+1017,336,6,2023-01-20,60,Root Canal,1500,Completed
+1018,272,9,2025-03-28,90,Filling,250,Completed
+1019,68,5,2025-08-03,90,Root Canal,1500,Completed
+1020,248,6,2024-11-16,45,Implant,5000,Completed
+1021,76,6,2023-09-03,60,Implant,5000,Completed
+1022,317,3,2024-01-31,60,Root Canal,1500,No-show
+1023,430,3,2022-08-09,60,Cleaning,300,No-show
+1024,163,10,2024-06-15,45,Cleaning,300,Completed
+1025,95,4,2024-09-09,45,Root Canal,1500,Completed
+1026,177,3,2023-02-22,30,Crown,1000,Completed
+1027,84,9,2024-09-02,60,Root Canal,1500,Completed
+1028,208,8,2023-10-06,60,Braces,4000,Cancelled
+1029,80,1,2023-08-06,45,Root Canal,1500,Cancelled
+1030,243,5,2023-12-04,60,Crown,1000,Completed
+1031,465,8,2022-04-28,45,Implant,5000,Completed
+1032,246,1,2024-09-11,60,Crown,1000,Completed
+1033,158,1,2025-05-19,45,Crown,1000,Completed
+1034,229,6,2025-04-09,90,Filling,250,Completed
+1035,329,4,2022-05-25,30,Whitening,700,Completed
+1036,143,4,2023-09-18,45,Implant,5000,Cancelled
+1037,229,2,2024-03-11,30,Braces,4000,Completed
+1038,309,10,2025-03-10,90,Cleaning,300,Completed
+1039,76,7,2023-03-09,30,Crown,1000,Completed
+1040,146,6,2024-12-15,60,Root Canal,1500,Completed
+1041,448,9,2023-07-28,60,Whitening,700,No-show
+1042,228,7,2023-12-08,30,Cleaning,300,Completed
+1043,373,7,2024-01-29,90,Whitening,700,Completed
+1044,307,2,2023-05-24,90,Cleaning,300,Completed
+1045,445,9,2024-06-23,45,Cleaning,300,Completed
+1046,303,7,2022-01-04,60,Braces,4000,Cancelled
+1047,469,5,2025-04-17,30,Braces,4000,Completed
+1048,364,10,2025-08-09,90,Cleaning,300,Completed
+1049,196,5,2025-02-12,45,Cleaning,300,Completed
+1050,155,10,2022-05-25,90,Braces,4000,Completed
+1051,238,4,2025-02-09,60,Root Canal,1500,Completed
+1052,135,5,2023-12-14,30,Implant,5000,Completed
+1053,458,5,2024-09-13,90,Braces,4000,Completed
+1054,353,4,2024-10-28,90,Cleaning,300,Completed
+1055,253,2,2024-12-19,30,Braces,4000,Completed
+1056,224,5,2023-07-11,60,Filling,250,Completed
+1057,192,9,2025-08-13,90,Crown,1000,Completed
+1058,298,1,2022-04-09,30,Implant,5000,Completed
+1059,355,3,2025-05-21,45,Whitening,700,Completed
+1060,185,7,2024-04-10,60,Cleaning,300,Completed
+1061,272,2,2023-09-10,60,Braces,4000,Completed
+1062,392,2,2022-12-05,45,Implant,5000,Completed
+1063,162,5,2023-10-30,45,Filling,250,Completed
+1064,186,2,2025-07-05,60,Crown,1000,Completed
+1065,71,9,2022-11-26,60,Implant,5000,Completed
+1066,211,6,2024-02-08,60,Whitening,700,Completed
+1067,258,4,2023-02-22,45,Braces,4000,Completed
+1068,315,9,2023-05-17,45,Implant,5000,Cancelled
+1069,40,2,2025-07-10,30,Root Canal,1500,Completed
+1070,160,6,2023-03-17,45,Braces,4000,Completed
+1071,306,9,2023-06-09,45,Implant,5000,Completed
+1072,15,2,2024-04-30,60,Cleaning,300,Completed
+1073,73,4,2024-06-16,45,Cleaning,300,Cancelled
+1074,41,7,2022-07-22,60,Cleaning,300,Completed
+1075,248,7,2024-05-29,30,Braces,4000,Completed
+1076,407,9,2025-08-17,30,Cleaning,300,Completed
+1077,130,1,2024-01-24,30,Root Canal,1500,Completed
+1078,387,2,2025-05-09,30,Whitening,700,Completed
+1079,462,4,2023-06-18,30,Filling,250,Completed
+1080,47,3,2024-11-26,45,Crown,1000,Completed
+1081,83,9,2025-03-30,60,Filling,250,Completed
+1082,51,10,2022-03-17,45,Filling,250,Completed
+1083,99,5,2022-03-13,30,Filling,250,Completed
+1084,499,2,2022-06-04,45,Implant,5000,Completed
+1085,244,6,2024-08-30,45,Filling,250,Cancelled
+1086,55,3,2025-05-02,45,Root Canal,1500,Completed
+1087,264,4,2025-07-23,60,Root Canal,1500,Completed
+1088,161,2,2023-12-15,90,Braces,4000,Completed
+1089,254,6,2022-01-26,90,Braces,4000,Completed
+1090,43,6,2022-07-12,60,Filling,250,Completed
+1091,234,10,2025-08-25,90,Braces,4000,Completed
+1092,228,4,2022-09-03,60,Crown,1000,No-show
+1093,220,4,2023-11-17,90,Whitening,700,No-show
+1094,481,6,2023-12-11,30,Implant,5000,Completed
+1095,252,2,2022-01-02,45,Braces,4000,No-show
+1096,347,2,2023-10-27,90,Root Canal,1500,Completed
+1097,356,10,2022-11-11,30,Cleaning,300,Completed
+1098,87,2,2024-12-05,30,Crown,1000,Cancelled
+1099,305,7,2022-07-24,60,Cleaning,300,Completed
+1100,372,8,2024-10-06,30,Cleaning,300,Completed
+1101,298,10,2023-04-14,60,Implant,5000,Completed
+1102,330,7,2022-09-04,60,Implant,5000,Completed
+1103,487,7,2023-03-02,60,Root Canal,1500,Completed
+1104,394,8,2022-05-25,90,Filling,250,Completed
+1105,255,4,2024-10-13,30,Braces,4000,Completed
+1106,28,2,2023-07-14,45,Braces,4000,Completed
+1107,92,7,2023-01-24,90,Crown,1000,Completed
+1108,320,2,2022-05-09,60,Cleaning,300,Completed
+1109,393,8,2023-08-01,30,Crown,1000,Completed
+1110,255,8,2024-10-29,90,Cleaning,300,Completed
+1111,441,9,2024-10-05,60,Filling,250,Completed
+1112,221,2,2022-09-15,30,Implant,5000,Completed
+1113,193,8,2022-03-22,90,Root Canal,1500,Completed
+1114,286,5,2023-09-08,90,Braces,4000,Completed
+1115,160,7,2024-08-29,45,Root Canal,1500,Completed
+1116,346,8,2023-04-20,90,Implant,5000,Completed
+1117,81,9,2025-02-01,90,Root Canal,1500,Completed
+1118,303,7,2024-12-22,30,Root Canal,1500,Completed
+1119,165,1,2025-03-19,60,Implant,5000,No-show
+1120,429,6,2022-12-30,30,Filling,250,Completed
+1121,14,6,2023-10-29,60,Implant,5000,Completed
+1122,183,7,2024-10-15,90,Braces,4000,Completed
+1123,127,4,2022-05-22,60,Braces,4000,Completed
+1124,353,2,2024-12-29,60,Filling,250,Completed
+1125,11,9,2022-05-28,60,Braces,4000,Completed
+1126,443,7,2022-01-02,60,Braces,4000,Completed
+1127,241,10,2022-11-28,90,Whitening,700,Completed
+1128,200,6,2024-01-11,30,Whitening,700,Completed
+1129,354,4,2022-05-02,30,Implant,5000,Completed
+1130,392,6,2022-07-26,60,Root Canal,1500,Completed
+1131,497,7,2024-07-11,45,Filling,250,Completed
+1132,499,2,2022-12-18,45,Root Canal,1500,Completed
+1133,153,10,2024-03-17,45,Whitening,700,Completed
+1134,381,2,2024-11-22,90,Implant,5000,Completed
+1135,35,10,2023-11-23,30,Filling,250,Completed
+1136,408,2,2022-01-15,90,Root Canal,1500,Completed
+1137,222,9,2022-01-13,60,Filling,250,Completed
+1138,129,10,2024-12-16,60,Cleaning,300,Completed
+1139,93,1,2023-06-18,90,Crown,1000,Completed
+1140,339,8,2025-06-23,45,Filling,250,Completed
+1141,315,7,2022-07-07,60,Crown,1000,Completed
+1142,237,3,2025-08-29,30,Filling,250,Completed
+1143,392,5,2023-10-19,45,Cleaning,300,Completed
+1144,426,2,2024-12-14,90,Root Canal,1500,Completed
+1145,422,5,2022-07-25,45,Implant,5000,Completed
+1146,121,7,2024-01-13,45,Whitening,700,Completed
+1147,15,4,2022-04-21,45,Braces,4000,Completed
+1148,224,7,2022-12-22,60,Root Canal,1500,Completed
+1149,70,1,2023-08-19,30,Cleaning,300,Completed
+1150,338,9,2022-05-19,60,Implant,5000,Completed
+1151,494,8,2025-02-09,45,Crown,1000,Cancelled
+1152,43,6,2025-06-06,30,Braces,4000,Cancelled
+1153,490,7,2022-06-09,60,Implant,5000,Completed
+1154,47,7,2022-06-10,60,Crown,1000,Completed
+1155,377,9,2023-05-02,45,Cleaning,300,Completed
+1156,298,9,2023-07-25,30,Filling,250,Completed
+1157,122,10,2023-04-10,60,Root Canal,1500,Cancelled
+1158,169,10,2022-08-02,30,Implant,5000,Completed
+1159,121,7,2023-08-18,90,Implant,5000,Completed
+1160,110,5,2025-04-16,45,Cleaning,300,Completed
+1161,302,1,2025-06-17,90,Root Canal,1500,Completed
+1162,486,2,2025-03-15,90,Filling,250,Completed
+1163,350,4,2022-07-26,60,Filling,250,Completed
+1164,186,8,2024-09-23,60,Implant,5000,Cancelled
+1165,331,10,2024-11-17,60,Implant,5000,Completed
+1166,410,1,2022-08-10,30,Implant,5000,Completed
+1167,159,6,2022-04-17,45,Whitening,700,Completed
+1168,440,8,2024-04-04,30,Filling,250,Cancelled
+1169,202,5,2024-05-25,90,Braces,4000,Cancelled
+1170,388,4,2022-01-14,60,Braces,4000,Cancelled
+1171,83,8,2024-08-06,60,Cleaning,300,Cancelled
+1172,209,1,2024-10-06,60,Implant,5000,Completed
+1173,400,8,2022-09-12,60,Implant,5000,Completed
+1174,431,6,2023-11-15,90,Crown,1000,Completed
+1175,83,5,2023-06-30,90,Implant,5000,Completed
+1176,374,9,2025-01-27,30,Whitening,700,Completed
+1177,391,1,2022-11-27,60,Root Canal,1500,Completed
+1178,329,3,2024-09-02,45,Crown,1000,Completed
+1179,157,6,2025-03-08,30,Root Canal,1500,Completed
+1180,265,3,2022-08-24,30,Braces,4000,Completed
+1181,232,8,2023-10-02,90,Implant,5000,Cancelled
+1182,304,6,2024-08-15,45,Whitening,700,Completed
+1183,189,3,2024-12-02,60,Cleaning,300,Completed
+1184,453,10,2023-11-19,90,Root Canal,1500,Cancelled
+1185,473,9,2025-08-28,45,Braces,4000,Cancelled
+1186,102,5,2022-12-04,45,Braces,4000,No-show
+1187,220,10,2022-05-15,45,Braces,4000,Completed
+1188,189,3,2022-06-06,60,Cleaning,300,Completed
+1189,223,8,2022-08-06,30,Braces,4000,Completed
+1190,105,4,2025-03-14,90,Braces,4000,Completed
+1191,196,3,2022-07-11,60,Whitening,700,Completed
+1192,111,5,2024-07-04,90,Implant,5000,Completed
+1193,406,3,2025-02-08,45,Root Canal,1500,Completed
+1194,121,10,2023-08-20,30,Whitening,700,No-show
+1195,351,8,2023-07-01,90,Cleaning,300,Completed
+1196,447,6,2023-10-30,30,Braces,4000,Completed
+1197,197,7,2023-05-04,90,Crown,1000,Completed
+1198,31,1,2025-05-13,60,Braces,4000,Completed
+1199,182,10,2022-08-06,60,Cleaning,300,Completed
+1200,318,7,2023-01-20,30,Braces,4000,Completed
+1201,68,9,2023-03-07,60,Root Canal,1500,Completed
+1202,87,9,2024-09-28,30,Filling,250,Completed
+1203,68,2,2022-05-11,90,Whitening,700,Cancelled
+1204,73,5,2023-01-21,60,Crown,1000,Completed
+1205,66,8,2024-05-09,30,Whitening,700,Completed
+1206,221,5,2024-07-22,60,Crown,1000,Completed
+1207,475,5,2024-07-21,60,Filling,250,Completed
+1208,162,8,2025-01-25,60,Root Canal,1500,Cancelled
+1209,337,8,2024-08-01,45,Filling,250,Cancelled
+1210,118,3,2023-03-19,30,Cleaning,300,Completed
+1211,362,8,2025-04-25,30,Root Canal,1500,Completed
+1212,475,8,2024-12-08,90,Braces,4000,No-show
+1213,364,9,2022-02-11,30,Root Canal,1500,Completed
+1214,434,3,2025-08-10,90,Root Canal,1500,Completed
+1215,445,5,2025-08-08,30,Whitening,700,Completed
+1216,261,5,2024-10-19,45,Implant,5000,Completed
+1217,3,9,2023-04-14,45,Filling,250,No-show
+1218,127,8,2022-11-16,45,Root Canal,1500,Cancelled
+1219,349,2,2024-03-15,30,Whitening,700,Completed
+1220,488,2,2024-07-31,90,Whitening,700,Completed
+1221,236,8,2024-03-02,60,Cleaning,300,Completed
+1222,305,1,2022-10-21,90,Crown,1000,No-show
+1223,487,8,2025-03-07,60,Braces,4000,Completed
+1224,465,10,2023-09-01,60,Crown,1000,No-show
+1225,411,5,2023-04-05,45,Cleaning,300,Cancelled
+1226,37,9,2024-09-30,60,Implant,5000,Completed
+1227,92,4,2022-03-26,90,Braces,4000,Completed
+1228,107,3,2025-05-02,90,Braces,4000,Completed
+1229,332,3,2025-05-18,90,Implant,5000,Completed
+1230,222,5,2023-01-07,30,Whitening,700,Completed
+1231,427,6,2024-02-08,45,Whitening,700,Completed
+1232,199,8,2023-08-23,45,Root Canal,1500,Completed
+1233,47,7,2022-06-25,60,Filling,250,Completed
+1234,323,7,2023-01-10,60,Filling,250,Completed
+1235,499,8,2024-02-16,30,Braces,4000,Completed
+1236,80,8,2024-09-18,45,Crown,1000,Completed
+1237,41,8,2024-07-11,30,Whitening,700,Completed
+1238,351,5,2022-04-21,60,Cleaning,300,No-show
+1239,292,1,2024-03-31,45,Filling,250,Completed
+1240,262,7,2022-01-19,30,Braces,4000,Completed
+1241,369,10,2023-07-15,90,Braces,4000,Completed
+1242,42,9,2023-05-07,60,Whitening,700,Completed
+1243,237,3,2022-07-25,30,Braces,4000,Completed
+1244,43,7,2023-08-24,45,Implant,5000,Completed
+1245,233,8,2025-08-30,60,Whitening,700,Completed
+1246,447,3,2025-07-27,60,Whitening,700,No-show
+1247,310,5,2024-06-01,45,Cleaning,300,Completed
+1248,3,7,2023-10-16,30,Root Canal,1500,Completed
+1249,245,8,2023-07-22,30,Braces,4000,Completed
+1250,382,10,2024-04-28,90,Implant,5000,Completed
+1251,499,10,2024-11-26,90,Whitening,700,Completed
+1252,354,7,2022-09-26,60,Crown,1000,Completed
+1253,8,4,2025-03-30,60,Braces,4000,Completed
+1254,497,4,2024-01-02,30,Implant,5000,Completed
+1255,75,4,2025-04-11,30,Cleaning,300,Completed
+1256,405,9,2022-04-24,90,Implant,5000,Completed
+1257,238,3,2022-01-26,45,Braces,4000,Completed
+1258,86,3,2024-07-01,90,Root Canal,1500,Completed
+1259,441,8,2022-04-15,90,Root Canal,1500,Completed
+1260,425,7,2022-01-22,45,Cleaning,300,Completed
+1261,323,7,2023-02-12,30,Whitening,700,Completed
+1262,297,10,2022-12-02,90,Implant,5000,Completed
+1263,249,9,2022-03-03,60,Braces,4000,Completed
+1264,271,1,2022-04-04,90,Cleaning,300,Completed
+1265,33,5,2025-05-11,90,Filling,250,Completed
+1266,319,6,2023-09-11,90,Root Canal,1500,Completed
+1267,83,5,2024-02-26,90,Crown,1000,Completed
+1268,119,9,2023-03-22,45,Root Canal,1500,Completed
+1269,174,10,2024-09-03,45,Filling,250,Cancelled
+1270,371,7,2025-01-12,90,Cleaning,300,Cancelled
+1271,335,6,2024-02-18,90,Implant,5000,Cancelled
+1272,83,10,2025-04-06,90,Implant,5000,No-show
+1273,45,8,2023-10-08,45,Whitening,700,Completed
+1274,311,8,2023-10-21,45,Cleaning,300,Completed
+1275,253,5,2024-12-26,30,Implant,5000,Completed
+1276,10,6,2023-09-17,45,Cleaning,300,Completed
+1277,90,9,2022-05-09,60,Whitening,700,Completed
+1278,221,2,2024-09-22,30,Implant,5000,Completed
+1279,250,5,2024-04-13,45,Braces,4000,Completed
+1280,24,9,2024-04-15,60,Implant,5000,Completed
+1281,448,9,2024-08-14,60,Cleaning,300,Cancelled
+1282,485,8,2022-08-26,30,Crown,1000,Completed
+1283,500,2,2023-03-08,90,Implant,5000,Completed
+1284,260,2,2022-05-10,30,Implant,5000,Completed
+1285,106,6,2023-04-27,45,Crown,1000,Completed
+1286,227,9,2022-05-03,45,Crown,1000,Completed
+1287,79,6,2024-03-05,90,Crown,1000,Cancelled
+1288,435,4,2022-11-12,60,Implant,5000,Completed
+1289,4,4,2025-06-09,90,Root Canal,1500,Completed
+1290,88,2,2022-08-30,90,Whitening,700,Completed
+1291,213,6,2024-04-13,60,Whitening,700,Completed
+1292,272,7,2023-05-23,45,Cleaning,300,Completed
+1293,212,7,2023-08-30,45,Cleaning,300,Completed
+1294,350,6,2024-06-29,90,Implant,5000,Completed
+1295,6,9,2024-09-12,30,Root Canal,1500,Completed
+1296,206,3,2025-03-31,30,Braces,4000,Completed
+1297,19,3,2025-07-20,90,Braces,4000,Completed
+1298,410,9,2024-10-06,30,Crown,1000,No-show
+1299,349,9,2024-11-23,60,Root Canal,1500,Completed
+1300,466,6,2024-09-26,60,Crown,1000,Completed
+1301,271,10,2022-04-13,30,Implant,5000,Completed
+1302,330,4,2023-04-27,45,Crown,1000,Completed
+1303,416,7,2024-12-21,90,Crown,1000,Completed
+1304,276,6,2023-11-11,45,Whitening,700,Completed
+1305,451,3,2025-02-07,90,Crown,1000,Completed
+1306,283,5,2025-08-07,60,Cleaning,300,Completed
+1307,12,1,2023-01-06,60,Implant,5000,Completed
+1308,156,7,2022-03-31,60,Cleaning,300,Completed
+1309,191,5,2023-01-15,30,Crown,1000,Completed
+1310,334,2,2022-05-14,60,Braces,4000,Completed
+1311,3,8,2023-11-06,90,Whitening,700,Completed
+1312,298,10,2022-06-30,60,Cleaning,300,Completed
+1313,342,10,2023-12-06,45,Whitening,700,Completed
+1314,378,4,2024-08-09,45,Crown,1000,Completed
+1315,99,6,2024-08-03,30,Whitening,700,Completed
+1316,218,7,2022-03-27,90,Braces,4000,Completed
+1317,455,3,2023-04-26,30,Braces,4000,Completed
+1318,190,9,2024-10-31,90,Cleaning,300,Completed
+1319,399,7,2025-02-26,90,Filling,250,Completed
+1320,217,8,2024-10-19,60,Filling,250,Completed
+1321,422,3,2025-02-24,90,Crown,1000,No-show
+1322,365,8,2022-09-30,45,Filling,250,Completed
+1323,271,2,2022-07-05,45,Crown,1000,Completed
+1324,383,3,2022-01-20,45,Root Canal,1500,Completed
+1325,210,2,2025-01-04,60,Braces,4000,Completed
+1326,21,9,2022-08-02,30,Whitening,700,Completed
+1327,192,5,2024-12-25,45,Braces,4000,Completed
+1328,74,3,2022-01-18,60,Root Canal,1500,Completed
+1329,157,5,2022-09-12,90,Braces,4000,Cancelled
+1330,251,1,2024-02-11,45,Cleaning,300,Completed
+1331,446,1,2023-06-23,30,Filling,250,Completed
+1332,290,8,2024-03-23,90,Root Canal,1500,Completed
+1333,428,10,2024-03-14,60,Implant,5000,Completed
+1334,326,8,2025-05-01,45,Implant,5000,Completed
+1335,444,6,2025-07-01,90,Crown,1000,Completed
+1336,320,7,2025-01-24,30,Implant,5000,Completed
+1337,174,9,2023-02-07,90,Cleaning,300,Cancelled
+1338,377,5,2022-09-17,30,Crown,1000,Cancelled
+1339,13,10,2023-08-01,30,Implant,5000,Completed
+1340,330,9,2022-07-17,60,Filling,250,Completed
+1341,278,10,2025-03-10,30,Cleaning,300,No-show
+1342,385,8,2025-04-28,30,Filling,250,Completed
+1343,273,3,2023-02-22,30,Braces,4000,Completed
+1344,126,10,2025-02-12,30,Whitening,700,Completed
+1345,311,6,2022-07-03,90,Braces,4000,Completed
+1346,442,1,2025-04-13,90,Filling,250,Completed
+1347,13,9,2022-02-15,60,Root Canal,1500,Completed
+1348,59,2,2023-06-05,60,Root Canal,1500,Completed
+1349,131,2,2025-06-07,45,Whitening,700,Completed
+1350,348,3,2023-10-29,45,Whitening,700,No-show
+1351,93,1,2023-02-27,30,Filling,250,No-show
+1352,164,3,2024-03-24,30,Whitening,700,Completed
+1353,483,2,2022-04-10,90,Whitening,700,Completed
+1354,306,10,2023-02-13,30,Cleaning,300,Completed
+1355,259,7,2025-01-11,45,Root Canal,1500,Completed
+1356,238,9,2024-06-14,30,Whitening,700,Completed
+1357,209,4,2024-09-01,90,Braces,4000,Completed
+1358,301,2,2022-04-30,30,Whitening,700,Completed
+1359,403,3,2024-02-10,45,Implant,5000,Completed
+1360,43,9,2023-12-09,60,Filling,250,Completed
+1361,192,9,2024-03-04,45,Implant,5000,No-show
+1362,488,7,2023-07-14,45,Implant,5000,Completed
+1363,238,10,2022-03-28,90,Braces,4000,Completed
+1364,1,1,2024-02-16,60,Crown,1000,No-show
+1365,430,7,2025-08-27,90,Whitening,700,Completed
+1366,300,9,2024-05-30,60,Implant,5000,Completed
+1367,274,10,2022-09-17,60,Braces,4000,Completed
+1368,358,2,2023-07-26,30,Whitening,700,Completed
+1369,144,7,2022-09-02,45,Crown,1000,Completed
+1370,411,6,2023-02-01,45,Filling,250,Completed
+1371,386,8,2025-04-16,60,Crown,1000,Completed
+1372,165,6,2022-06-09,60,Cleaning,300,Completed
+1373,169,1,2024-06-10,45,Root Canal,1500,No-show
+1374,312,8,2024-11-13,45,Crown,1000,Cancelled
+1375,212,9,2025-01-27,30,Braces,4000,Completed
+1376,42,2,2022-06-29,90,Implant,5000,Completed
+1377,228,2,2022-12-21,30,Implant,5000,Completed
+1378,308,6,2025-02-24,60,Implant,5000,Completed
+1379,416,1,2024-03-01,90,Cleaning,300,Completed
+1380,99,8,2022-01-04,30,Root Canal,1500,Completed
+1381,389,5,2022-03-10,30,Cleaning,300,Completed
+1382,315,5,2025-08-26,60,Cleaning,300,Completed
+1383,496,6,2022-01-20,45,Cleaning,300,No-show
+1384,361,10,2023-01-15,30,Whitening,700,Completed
+1385,421,7,2022-03-13,45,Braces,4000,Completed
+1386,257,8,2024-01-03,30,Implant,5000,Completed
+1387,379,10,2023-07-20,45,Filling,250,Completed
+1388,382,2,2023-08-18,45,Braces,4000,Completed
+1389,439,4,2022-08-22,45,Whitening,700,Cancelled
+1390,12,9,2022-10-06,60,Cleaning,300,Completed
+1391,233,1,2025-08-25,60,Crown,1000,Completed
+1392,333,1,2022-02-24,90,Crown,1000,Completed
+1393,209,5,2024-05-08,60,Root Canal,1500,Completed
+1394,254,6,2025-06-01,30,Crown,1000,Completed
+1395,143,7,2025-01-14,30,Crown,1000,Completed
+1396,100,6,2025-02-24,90,Whitening,700,Completed
+1397,378,4,2024-10-15,30,Filling,250,Completed
+1398,101,3,2023-10-14,90,Braces,4000,Cancelled
+1399,321,2,2022-12-15,60,Whitening,700,Completed
+1400,13,10,2023-05-15,30,Root Canal,1500,Completed
+1401,56,8,2023-01-21,60,Implant,5000,Completed
+1402,421,6,2023-10-09,45,Whitening,700,Completed
+1403,318,8,2025-01-23,45,Braces,4000,Completed
+1404,64,2,2023-05-13,30,Crown,1000,Completed
+1405,456,2,2023-02-26,30,Braces,4000,Completed
+1406,227,1,2025-07-07,45,Braces,4000,Cancelled
+1407,34,2,2022-05-01,60,Filling,250,Completed
+1408,436,7,2024-06-06,30,Filling,250,Completed
+1409,211,4,2023-08-03,90,Braces,4000,Completed
+1410,408,7,2022-07-05,30,Root Canal,1500,Completed
+1411,346,1,2024-02-19,30,Whitening,700,Completed
+1412,99,2,2024-11-11,90,Filling,250,Completed
+1413,35,10,2022-03-23,30,Braces,4000,Completed
+1414,261,5,2022-10-06,45,Filling,250,Completed
+1415,318,8,2022-12-13,60,Root Canal,1500,Completed
+1416,23,1,2025-06-03,45,Cleaning,300,Completed
+1417,263,6,2024-03-12,45,Whitening,700,Completed
+1418,398,3,2022-03-13,60,Filling,250,Cancelled
+1419,176,5,2023-09-15,45,Root Canal,1500,Completed
+1420,337,3,2022-04-18,60,Braces,4000,Completed
+1421,428,9,2023-12-24,30,Cleaning,300,Completed
+1422,500,4,2023-03-15,30,Root Canal,1500,Completed
+1423,97,8,2025-04-16,45,Implant,5000,Completed
+1424,437,10,2025-08-05,90,Filling,250,Completed
+1425,169,3,2023-04-28,60,Filling,250,Completed
+1426,467,1,2023-05-24,30,Root Canal,1500,Cancelled
+1427,328,4,2022-05-15,90,Cleaning,300,Cancelled
+1428,123,8,2024-05-09,45,Root Canal,1500,Completed
+1429,106,7,2023-12-11,60,Implant,5000,Completed
+1430,186,1,2022-01-13,45,Implant,5000,No-show
+1431,59,3,2023-07-28,30,Whitening,700,Completed
+1432,300,6,2022-11-08,60,Root Canal,1500,Completed
+1433,146,3,2023-03-29,30,Braces,4000,Completed
+1434,174,9,2024-05-25,45,Whitening,700,Completed
+1435,91,5,2025-05-03,45,Cleaning,300,Completed
+1436,71,7,2023-04-18,30,Braces,4000,Completed
+1437,157,8,2025-02-22,30,Whitening,700,Cancelled
+1438,339,3,2024-08-25,45,Whitening,700,Completed
+1439,74,3,2023-01-12,90,Crown,1000,Completed
+1440,356,6,2023-12-22,45,Cleaning,300,Completed
+1441,326,4,2023-07-27,60,Filling,250,Completed
+1442,97,9,2024-07-08,30,Implant,5000,Completed
+1443,127,1,2024-02-06,60,Implant,5000,Completed
+1444,261,10,2025-04-15,60,Implant,5000,Completed
+1445,402,8,2025-04-20,90,Cleaning,300,Completed
+1446,385,9,2022-10-31,30,Cleaning,300,Completed
+1447,92,6,2025-02-11,60,Root Canal,1500,Completed
+1448,367,8,2024-04-29,60,Filling,250,Completed
+1449,327,10,2025-03-27,90,Whitening,700,Completed
+1450,104,8,2025-05-21,30,Cleaning,300,Completed
+1451,218,7,2023-01-16,45,Root Canal,1500,Completed
+1452,282,2,2022-08-22,45,Implant,5000,Completed
+1453,228,9,2022-01-10,45,Implant,5000,Completed
+1454,239,9,2023-09-29,60,Cleaning,300,Completed
+1455,222,7,2022-02-07,60,Root Canal,1500,Completed
+1456,140,7,2022-12-28,60,Implant,5000,Completed
+1457,136,2,2024-04-21,30,Cleaning,300,Completed
+1458,257,9,2023-06-23,60,Braces,4000,Completed
+1459,117,2,2024-09-14,30,Implant,5000,Completed
+1460,280,4,2025-07-28,30,Braces,4000,Completed
+1461,129,5,2024-12-13,60,Cleaning,300,Completed
+1462,71,9,2022-01-15,60,Cleaning,300,Completed
+1463,145,6,2023-06-05,60,Braces,4000,Completed
+1464,388,1,2022-01-03,90,Root Canal,1500,Completed
+1465,390,3,2025-03-24,90,Crown,1000,Completed
+1466,384,4,2024-10-18,90,Cleaning,300,Completed
+1467,403,9,2023-08-08,90,Cleaning,300,Completed
+1468,175,2,2025-08-11,90,Crown,1000,Completed
+1469,395,7,2025-02-20,60,Implant,5000,Completed
+1470,286,1,2025-02-03,45,Root Canal,1500,Completed
+1471,66,5,2023-04-23,60,Cleaning,300,Completed
+1472,428,6,2022-06-11,30,Root Canal,1500,Completed
+1473,352,7,2022-11-15,60,Cleaning,300,Completed
+1474,291,1,2024-04-03,60,Whitening,700,Completed
+1475,170,10,2023-01-05,45,Cleaning,300,No-show
+1476,201,2,2023-10-15,90,Root Canal,1500,Completed
+1477,169,10,2024-02-04,90,Cleaning,300,Completed
+1478,48,3,2022-04-04,90,Crown,1000,Cancelled
+1479,17,10,2022-08-10,30,Crown,1000,Completed
+1480,36,7,2025-01-10,90,Braces,4000,Completed
+1481,338,9,2023-03-11,60,Cleaning,300,Completed
+1482,266,1,2022-05-25,30,Root Canal,1500,Completed
+1483,211,7,2022-03-10,45,Whitening,700,Cancelled
+1484,215,8,2022-12-26,45,Braces,4000,Completed
+1485,444,4,2025-08-06,30,Root Canal,1500,No-show
+1486,222,8,2024-03-18,45,Implant,5000,Completed
+1487,159,10,2023-10-04,45,Filling,250,Completed
+1488,235,5,2024-12-24,45,Filling,250,Completed
+1489,229,2,2023-08-02,45,Braces,4000,No-show
+1490,270,6,2023-12-14,90,Filling,250,Completed
+1491,21,2,2025-03-07,90,Root Canal,1500,Completed
+1492,234,6,2022-05-12,60,Crown,1000,Cancelled
+1493,415,3,2024-06-21,60,Root Canal,1500,Completed
+1494,317,7,2022-05-29,90,Cleaning,300,Completed
+1495,94,10,2024-02-25,90,Root Canal,1500,Cancelled
+1496,23,4,2022-07-27,30,Root Canal,1500,Completed
+1497,276,5,2024-09-16,45,Whitening,700,Cancelled
+1498,462,4,2025-06-27,30,Crown,1000,Completed
+1499,284,2,2023-09-05,90,Root Canal,1500,No-show
+1500,259,6,2022-04-27,60,Braces,4000,Completed
+1501,107,9,2024-07-08,90,Root Canal,1500,Completed
+1502,328,8,2024-06-01,30,Root Canal,1500,Completed
+1503,439,4,2022-04-07,90,Whitening,700,Completed
+1504,59,3,2023-11-07,90,Braces,4000,Completed
+1505,249,8,2024-10-26,60,Crown,1000,Completed
+1506,125,8,2022-07-23,30,Braces,4000,Completed
+1507,431,3,2023-01-03,45,Root Canal,1500,Completed
+1508,52,3,2023-03-30,45,Implant,5000,Completed
+1509,201,3,2023-02-10,60,Braces,4000,Completed
+1510,347,5,2025-08-14,30,Crown,1000,Completed
+1511,111,1,2023-05-05,45,Root Canal,1500,Completed
+1512,429,9,2025-05-29,45,Root Canal,1500,Completed
+1513,228,1,2023-09-03,30,Root Canal,1500,Completed
+1514,393,4,2024-12-24,30,Braces,4000,Completed
+1515,103,2,2025-07-16,45,Whitening,700,Cancelled
+1516,8,6,2025-02-16,30,Root Canal,1500,Completed
+1517,113,2,2023-05-22,45,Crown,1000,Completed
+1518,213,9,2023-05-10,45,Crown,1000,Completed
+1519,288,4,2023-12-05,30,Implant,5000,Completed
+1520,220,2,2023-02-27,45,Filling,250,Completed
+1521,166,3,2022-12-29,45,Cleaning,300,Completed
+1522,7,7,2022-04-27,30,Root Canal,1500,Completed
+1523,337,5,2022-11-11,45,Root Canal,1500,Completed
+1524,112,7,2022-07-31,60,Braces,4000,Completed
+1525,53,9,2025-04-26,60,Implant,5000,Completed
+1526,308,6,2025-04-11,45,Whitening,700,No-show
+1527,395,3,2024-06-27,90,Crown,1000,Cancelled
+1528,453,6,2022-06-19,60,Cleaning,300,Completed
+1529,312,10,2022-08-30,90,Braces,4000,Completed
+1530,380,4,2022-06-14,90,Root Canal,1500,Completed
+1531,389,2,2022-09-13,30,Cleaning,300,Completed
+1532,388,4,2023-11-30,60,Cleaning,300,Completed
+1533,256,5,2023-12-25,30,Braces,4000,Completed
+1534,329,1,2023-05-03,45,Cleaning,300,Completed
+1535,485,8,2023-09-24,45,Crown,1000,Completed
+1536,330,1,2022-07-07,60,Cleaning,300,Completed
+1537,385,1,2024-04-12,90,Crown,1000,Completed
+1538,176,4,2023-07-11,45,Implant,5000,Completed
+1539,470,4,2025-04-11,45,Filling,250,Completed
+1540,267,6,2022-11-19,45,Filling,250,Cancelled
+1541,34,8,2023-12-04,45,Root Canal,1500,Completed
+1542,73,4,2023-04-24,30,Cleaning,300,Completed
+1543,282,4,2023-12-21,45,Braces,4000,Completed
+1544,372,8,2023-02-16,45,Filling,250,Completed
+1545,126,7,2025-08-17,60,Cleaning,300,Completed
+1546,147,10,2022-07-06,45,Filling,250,Completed
+1547,442,8,2022-05-21,90,Crown,1000,Completed
+1548,86,8,2022-09-02,30,Whitening,700,Completed
+1549,377,7,2025-06-08,90,Root Canal,1500,Completed
+1550,247,1,2024-12-01,45,Implant,5000,No-show
+1551,389,5,2023-04-18,90,Root Canal,1500,Cancelled
+1552,132,7,2025-07-07,45,Filling,250,Completed
+1553,193,9,2024-12-30,90,Whitening,700,Completed
+1554,367,8,2024-12-18,90,Braces,4000,Completed
+1555,3,1,2024-07-26,45,Cleaning,300,Cancelled
+1556,213,7,2022-03-04,60,Root Canal,1500,Completed
+1557,329,10,2022-12-01,60,Root Canal,1500,Completed
+1558,472,2,2025-07-22,30,Root Canal,1500,Cancelled
+1559,391,7,2025-08-23,90,Filling,250,Completed
+1560,370,6,2023-05-25,60,Implant,5000,Cancelled
+1561,357,1,2022-08-19,90,Crown,1000,Completed
+1562,125,8,2022-05-22,90,Root Canal,1500,Completed
+1563,362,1,2025-01-09,30,Implant,5000,Completed
+1564,484,3,2023-01-21,45,Whitening,700,Completed
+1565,488,3,2023-07-07,60,Cleaning,300,Completed
+1566,330,7,2023-09-08,30,Braces,4000,Completed
+1567,462,2,2024-03-08,90,Crown,1000,Completed
+1568,219,5,2022-03-18,45,Root Canal,1500,Completed
+1569,338,7,2024-11-17,60,Filling,250,No-show
+1570,449,2,2023-04-10,60,Crown,1000,Completed
+1571,409,6,2023-02-09,30,Crown,1000,Completed
+1572,477,7,2025-06-27,45,Whitening,700,Completed
+1573,418,8,2022-09-28,60,Braces,4000,No-show
+1574,357,7,2022-02-18,30,Braces,4000,Completed
+1575,221,3,2023-09-21,90,Crown,1000,Completed
+1576,69,4,2025-08-20,45,Whitening,700,Completed
+1577,57,8,2023-12-04,90,Cleaning,300,Completed
+1578,384,3,2024-05-13,45,Cleaning,300,Completed
+1579,447,7,2025-03-08,45,Whitening,700,No-show
+1580,56,3,2024-05-04,90,Crown,1000,Cancelled
+1581,64,5,2023-01-24,30,Whitening,700,Completed
+1582,121,8,2022-05-28,30,Whitening,700,Completed
+1583,5,1,2023-12-19,90,Crown,1000,Completed
+1584,341,10,2022-06-08,60,Implant,5000,No-show
+1585,406,1,2025-06-02,30,Braces,4000,Completed
+1586,493,5,2025-05-18,90,Filling,250,Completed
+1587,310,7,2022-08-06,90,Root Canal,1500,Completed
+1588,176,6,2022-07-08,60,Whitening,700,Completed
+1589,194,10,2022-01-19,45,Whitening,700,Completed
+1590,413,2,2022-04-06,30,Whitening,700,Cancelled
+1591,206,3,2025-07-13,30,Root Canal,1500,Cancelled
+1592,272,5,2025-04-28,30,Filling,250,Completed
+1593,352,8,2022-12-12,45,Whitening,700,Completed
+1594,327,6,2022-07-23,90,Crown,1000,Completed
+1595,24,6,2022-11-04,30,Crown,1000,Completed
+1596,205,10,2025-07-03,90,Cleaning,300,Completed
+1597,477,8,2023-09-15,30,Whitening,700,Completed
+1598,311,4,2023-08-02,30,Crown,1000,Completed
+1599,293,9,2024-12-02,45,Implant,5000,Completed
+1600,45,5,2024-09-06,30,Cleaning,300,Completed
+1601,489,2,2024-09-28,90,Cleaning,300,Cancelled
+1602,125,4,2022-05-11,90,Crown,1000,Completed
+1603,359,2,2024-06-23,45,Implant,5000,Cancelled
+1604,15,3,2024-06-29,30,Root Canal,1500,No-show
+1605,113,5,2023-02-07,60,Root Canal,1500,Completed
+1606,70,9,2025-06-16,90,Crown,1000,Completed
+1607,171,4,2022-04-27,90,Braces,4000,Completed
+1608,467,7,2022-02-03,30,Crown,1000,Completed
+1609,133,2,2022-04-11,90,Implant,5000,Completed
+1610,175,10,2022-11-04,60,Braces,4000,Completed
+1611,294,6,2024-09-30,45,Crown,1000,Cancelled
+1612,195,10,2023-11-20,45,Implant,5000,Completed
+1613,275,4,2025-06-11,30,Whitening,700,Completed
+1614,187,3,2022-07-20,90,Root Canal,1500,Completed
+1615,276,8,2022-05-23,45,Braces,4000,Completed
+1616,152,4,2025-08-09,60,Cleaning,300,Completed
+1617,308,5,2025-07-12,90,Crown,1000,Completed
+1618,411,1,2025-06-10,45,Crown,1000,Completed
+1619,353,2,2023-05-31,60,Whitening,700,Completed
+1620,245,4,2022-07-10,60,Implant,5000,Completed
+1621,193,1,2022-03-08,90,Whitening,700,Completed
+1622,108,4,2023-12-18,60,Cleaning,300,Completed
+1623,439,8,2022-03-20,30,Implant,5000,Completed
+1624,338,3,2022-09-18,90,Whitening,700,No-show
+1625,217,8,2024-06-10,30,Filling,250,Completed
+1626,37,9,2023-11-04,60,Implant,5000,Completed
+1627,100,9,2025-06-30,60,Whitening,700,Completed
+1628,386,10,2025-01-30,90,Braces,4000,Completed
+1629,156,8,2023-09-06,30,Implant,5000,Cancelled
+1630,357,8,2024-02-10,45,Filling,250,Completed
+1631,412,4,2022-02-15,60,Cleaning,300,Completed
+1632,295,2,2023-08-18,30,Whitening,700,Completed
+1633,219,3,2024-11-27,45,Root Canal,1500,No-show
+1634,243,3,2023-10-25,30,Braces,4000,Completed
+1635,333,6,2022-09-26,30,Braces,4000,No-show
+1636,207,4,2023-07-04,90,Cleaning,300,Completed
+1637,251,5,2022-11-30,30,Braces,4000,Completed
+1638,398,2,2022-10-18,45,Crown,1000,Completed
+1639,196,5,2023-03-04,90,Implant,5000,Completed
+1640,60,2,2023-03-11,90,Whitening,700,Completed
+1641,466,9,2023-11-24,30,Root Canal,1500,Completed
+1642,294,8,2022-08-19,45,Braces,4000,Completed
+1643,407,10,2022-02-23,60,Crown,1000,Completed
+1644,331,7,2024-08-11,45,Root Canal,1500,Completed
+1645,167,2,2024-08-19,60,Filling,250,Completed
+1646,11,7,2024-08-16,45,Root Canal,1500,Completed
+1647,300,9,2023-01-17,90,Braces,4000,Completed
+1648,495,2,2024-10-02,30,Implant,5000,Completed
+1649,93,1,2023-04-04,45,Implant,5000,Completed
+1650,21,3,2024-02-15,90,Implant,5000,Completed
+1651,288,5,2023-10-03,45,Crown,1000,Completed
+1652,260,5,2024-05-05,30,Braces,4000,No-show
+1653,484,1,2024-01-15,60,Filling,250,Completed
+1654,485,9,2022-04-05,45,Whitening,700,Completed
+1655,72,10,2022-05-17,60,Crown,1000,Completed
+1656,467,6,2023-03-11,90,Crown,1000,Completed
+1657,420,1,2023-08-18,45,Crown,1000,Completed
+1658,154,4,2022-08-02,45,Braces,4000,Completed
+1659,303,6,2023-10-14,45,Filling,250,Completed
+1660,217,2,2022-11-06,60,Cleaning,300,Completed
+1661,463,3,2024-09-25,60,Whitening,700,Completed
+1662,131,7,2025-05-23,90,Root Canal,1500,Completed
+1663,323,5,2024-03-27,45,Filling,250,Completed
+1664,337,9,2023-01-23,45,Crown,1000,Completed
+1665,162,7,2024-09-06,45,Root Canal,1500,Completed
+1666,127,2,2025-05-31,90,Braces,4000,No-show
+1667,351,9,2024-04-24,60,Braces,4000,Completed
+1668,46,6,2025-05-19,90,Braces,4000,Completed
+1669,445,4,2022-01-31,60,Implant,5000,Completed
+1670,497,4,2023-08-18,60,Braces,4000,Completed
+1671,64,3,2025-04-29,90,Braces,4000,Completed
+1672,251,2,2025-01-13,60,Filling,250,Completed
+1673,145,9,2023-07-12,60,Crown,1000,Completed
+1674,25,3,2024-01-16,60,Filling,250,Completed
+1675,177,9,2024-04-25,60,Implant,5000,Completed
+1676,133,1,2025-04-28,90,Root Canal,1500,Completed
+1677,194,10,2024-01-23,45,Crown,1000,Completed
+1678,328,6,2023-06-19,60,Braces,4000,Cancelled
+1679,362,8,2024-05-28,45,Crown,1000,Completed
+1680,409,8,2024-02-20,45,Root Canal,1500,No-show
+1681,267,4,2023-05-15,60,Whitening,700,No-show
+1682,486,5,2023-08-27,60,Crown,1000,Cancelled
+1683,47,2,2023-02-25,90,Implant,5000,Completed
+1684,48,3,2022-10-07,30,Crown,1000,Completed
+1685,284,8,2022-02-10,30,Braces,4000,Completed
+1686,478,3,2023-05-11,30,Root Canal,1500,Completed
+1687,347,9,2024-07-16,90,Root Canal,1500,Completed
+1688,98,1,2022-12-07,30,Root Canal,1500,Completed
+1689,177,4,2022-02-15,90,Crown,1000,Completed
+1690,87,9,2025-06-13,30,Filling,250,Completed
+1691,430,3,2025-04-24,45,Cleaning,300,Completed
+1692,195,3,2023-03-13,60,Braces,4000,Completed
+1693,348,4,2022-04-02,60,Braces,4000,Completed
+1694,151,5,2025-06-10,30,Whitening,700,Completed
+1695,292,7,2024-01-03,45,Braces,4000,Completed
+1696,492,9,2024-04-02,45,Whitening,700,Cancelled
+1697,435,8,2023-07-10,30,Root Canal,1500,Cancelled
+1698,236,6,2025-04-06,30,Whitening,700,Completed
+1699,180,3,2024-06-26,60,Whitening,700,Completed
+1700,221,8,2022-12-28,90,Whitening,700,Completed
+1701,461,3,2022-09-05,45,Braces,4000,Completed
+1702,4,3,2022-06-05,90,Braces,4000,Cancelled
+1703,192,5,2023-01-21,60,Cleaning,300,Completed
+1704,275,5,2024-10-17,60,Root Canal,1500,Cancelled
+1705,225,3,2023-01-10,30,Root Canal,1500,Completed
+1706,3,6,2023-02-19,45,Whitening,700,Completed
+1707,21,3,2024-04-09,45,Braces,4000,Completed
+1708,462,1,2025-06-22,90,Root Canal,1500,Completed
+1709,246,5,2025-05-14,45,Crown,1000,Completed
+1710,254,3,2025-02-18,30,Root Canal,1500,Completed
+1711,452,7,2022-03-28,60,Implant,5000,Completed
+1712,56,1,2025-04-01,90,Cleaning,300,Completed
+1713,7,4,2022-12-07,45,Cleaning,300,Completed
+1714,220,10,2024-06-13,30,Crown,1000,Completed
+1715,145,8,2025-08-07,30,Root Canal,1500,Completed
+1716,317,3,2025-05-23,30,Implant,5000,Completed
+1717,59,5,2023-08-27,45,Cleaning,300,Completed
+1718,102,8,2023-07-06,45,Crown,1000,Completed
+1719,313,3,2025-07-27,30,Crown,1000,Completed
+1720,325,3,2025-08-06,45,Implant,5000,Completed
+1721,20,5,2022-09-27,45,Braces,4000,Completed
+1722,316,4,2022-10-01,45,Cleaning,300,Completed
+1723,209,9,2023-01-03,30,Implant,5000,Completed
+1724,119,4,2024-07-09,60,Crown,1000,Completed
+1725,262,7,2023-05-10,60,Root Canal,1500,Completed
+1726,187,5,2025-06-06,30,Whitening,700,Completed
+1727,164,1,2025-02-20,60,Crown,1000,Completed
+1728,339,6,2024-12-19,45,Braces,4000,Completed
+1729,466,10,2023-07-12,45,Whitening,700,Completed
+1730,486,8,2024-07-07,30,Root Canal,1500,Completed
+1731,50,1,2022-02-13,60,Whitening,700,Completed
+1732,415,6,2024-12-28,45,Whitening,700,Completed
+1733,108,10,2024-12-24,60,Cleaning,300,Completed
+1734,67,10,2023-07-01,90,Braces,4000,Cancelled
+1735,468,4,2024-05-31,30,Braces,4000,Completed
+1736,51,2,2024-05-25,45,Crown,1000,Completed
+1737,390,4,2022-08-09,60,Whitening,700,Completed
+1738,215,9,2024-05-24,45,Braces,4000,Completed
+1739,465,9,2022-10-20,60,Implant,5000,Cancelled
+1740,368,2,2025-07-23,60,Whitening,700,Completed
+1741,269,9,2025-06-12,90,Braces,4000,Completed
+1742,357,3,2024-02-04,30,Cleaning,300,Completed
+1743,32,4,2024-04-22,60,Braces,4000,No-show
+1744,446,9,2023-04-26,90,Root Canal,1500,Completed
+1745,261,7,2022-09-30,30,Cleaning,300,Completed
+1746,106,3,2024-02-01,90,Root Canal,1500,Completed
+1747,304,1,2022-02-28,30,Cleaning,300,Completed
+1748,269,5,2022-05-21,90,Filling,250,Completed
+1749,363,5,2022-03-29,60,Implant,5000,Completed
+1750,274,4,2022-12-28,30,Cleaning,300,Completed
+1751,483,5,2024-07-23,60,Braces,4000,Completed
+1752,27,4,2022-12-06,45,Whitening,700,Cancelled
+1753,333,6,2022-01-31,45,Filling,250,Completed
+1754,362,9,2024-03-28,60,Whitening,700,Completed
+1755,460,10,2024-01-13,60,Crown,1000,Completed
+1756,321,1,2022-01-02,60,Whitening,700,No-show
+1757,144,3,2023-05-31,60,Cleaning,300,Completed
+1758,445,10,2024-08-12,60,Braces,4000,Completed
+1759,196,5,2022-11-09,30,Crown,1000,Completed
+1760,167,5,2025-06-06,45,Implant,5000,Completed
+1761,440,7,2022-07-22,45,Filling,250,Completed
+1762,372,7,2023-06-14,45,Root Canal,1500,Completed
+1763,48,8,2025-01-18,60,Cleaning,300,Cancelled
+1764,442,3,2022-10-03,45,Root Canal,1500,Completed
+1765,374,3,2025-05-31,45,Filling,250,Completed
+1766,454,3,2025-08-04,60,Braces,4000,Completed
+1767,36,3,2023-05-18,90,Crown,1000,Completed
+1768,466,7,2022-04-03,30,Root Canal,1500,Completed
+1769,373,1,2022-02-04,30,Crown,1000,Completed
+1770,57,1,2022-08-18,30,Root Canal,1500,Completed
+1771,43,5,2024-06-30,30,Cleaning,300,Completed
+1772,406,1,2024-12-30,45,Crown,1000,Completed
+1773,174,2,2022-08-09,30,Filling,250,Completed
+1774,289,8,2025-04-17,45,Cleaning,300,Completed
+1775,80,4,2022-06-22,45,Whitening,700,Completed
+1776,322,9,2025-08-07,30,Filling,250,Completed
+1777,53,9,2024-03-28,30,Braces,4000,Completed
+1778,429,7,2025-08-30,60,Braces,4000,Completed
+1779,13,4,2023-07-21,45,Braces,4000,Cancelled
+1780,336,5,2022-04-23,90,Root Canal,1500,Completed
+1781,453,2,2023-08-04,45,Crown,1000,Completed
+1782,115,2,2024-12-30,90,Cleaning,300,No-show
+1783,171,2,2024-10-25,60,Whitening,700,Completed
+1784,310,3,2023-09-07,60,Braces,4000,Cancelled
+1785,308,3,2024-06-29,45,Root Canal,1500,Completed
+1786,352,5,2022-06-06,90,Cleaning,300,Cancelled
+1787,139,8,2023-06-07,60,Whitening,700,Cancelled
+1788,365,2,2023-04-14,60,Whitening,700,Completed
+1789,77,3,2023-05-17,30,Implant,5000,Cancelled
+1790,370,8,2022-07-31,60,Cleaning,300,Completed
+1791,492,5,2022-09-02,30,Braces,4000,Completed
+1792,66,3,2025-02-11,45,Braces,4000,Completed
+1793,218,8,2023-11-10,90,Whitening,700,Completed
+1794,171,3,2025-05-15,90,Filling,250,Completed
+1795,255,9,2024-09-20,45,Root Canal,1500,Completed
+1796,118,7,2024-01-27,90,Filling,250,Completed
+1797,270,10,2024-10-05,30,Filling,250,Completed
+1798,186,1,2023-05-08,45,Crown,1000,Completed
+1799,286,8,2022-09-28,45,Implant,5000,Completed
+1800,179,6,2025-01-03,45,Braces,4000,Completed
+1801,428,9,2024-05-23,45,Whitening,700,Completed
+1802,115,1,2024-12-13,90,Cleaning,300,Completed
+1803,361,3,2024-08-11,45,Braces,4000,No-show
+1804,495,7,2025-05-07,90,Crown,1000,Completed
+1805,340,10,2023-07-09,60,Braces,4000,Completed
+1806,446,3,2022-12-13,30,Root Canal,1500,Completed
+1807,41,4,2024-10-30,30,Cleaning,300,Completed
+1808,417,7,2024-07-03,30,Braces,4000,Completed
+1809,381,3,2025-06-19,45,Implant,5000,Completed
+1810,173,8,2022-09-30,60,Root Canal,1500,Completed
+1811,31,1,2023-08-11,30,Whitening,700,Completed
+1812,203,7,2023-04-22,45,Filling,250,Completed
+1813,133,10,2025-02-14,90,Filling,250,Completed
+1814,477,3,2024-12-05,60,Crown,1000,Completed
+1815,487,3,2023-04-03,60,Braces,4000,Completed
+1816,113,7,2022-07-17,45,Root Canal,1500,Completed
+1817,287,10,2022-10-04,45,Implant,5000,Completed
+1818,245,6,2025-02-06,30,Implant,5000,Completed
+1819,28,6,2022-01-03,90,Implant,5000,Completed
+1820,54,2,2024-12-26,90,Cleaning,300,Completed
+1821,172,1,2024-06-08,60,Filling,250,Completed
+1822,55,2,2023-09-01,45,Whitening,700,Completed
+1823,466,5,2025-08-14,45,Filling,250,Completed
+1824,476,1,2025-04-12,45,Filling,250,Completed
+1825,292,10,2024-05-31,45,Whitening,700,Completed
+1826,248,1,2022-02-20,30,Filling,250,No-show
+1827,159,1,2022-10-10,30,Whitening,700,Completed
+1828,204,9,2024-07-24,60,Implant,5000,Completed
+1829,372,6,2023-05-10,45,Whitening,700,Completed
+1830,170,7,2025-06-10,45,Crown,1000,Completed
+1831,77,1,2024-08-07,30,Filling,250,Completed
+1832,437,1,2022-12-10,90,Root Canal,1500,Completed
+1833,238,2,2024-09-20,60,Cleaning,300,Completed
+1834,111,3,2024-05-28,30,Crown,1000,Completed
+1835,374,10,2022-06-11,45,Filling,250,Completed
+1836,174,5,2024-02-10,60,Root Canal,1500,Completed
+1837,221,1,2022-08-07,60,Filling,250,Cancelled
+1838,313,10,2023-05-30,90,Cleaning,300,Completed
+1839,255,2,2025-03-03,30,Cleaning,300,Completed
+1840,159,9,2022-05-01,30,Cleaning,300,Completed
+1841,161,3,2023-01-05,30,Root Canal,1500,Completed
+1842,296,6,2023-06-23,60,Cleaning,300,Completed
+1843,364,8,2023-05-12,60,Braces,4000,Completed
+1844,391,8,2022-09-18,60,Root Canal,1500,No-show
+1845,250,1,2024-09-15,45,Braces,4000,No-show
+1846,210,10,2022-05-18,60,Implant,5000,Completed
+1847,433,10,2025-06-30,45,Root Canal,1500,Completed
+1848,212,9,2025-01-06,60,Whitening,700,Completed
+1849,350,1,2024-11-06,90,Whitening,700,Cancelled
+1850,359,9,2024-09-19,30,Crown,1000,Completed
+1851,149,7,2025-02-06,30,Cleaning,300,Cancelled
+1852,38,4,2023-06-06,45,Filling,250,Completed
+1853,48,6,2023-11-25,90,Implant,5000,Completed
+1854,461,8,2022-01-18,90,Root Canal,1500,Completed
+1855,56,7,2023-02-16,30,Braces,4000,Completed
+1856,34,6,2022-11-22,90,Cleaning,300,Completed
+1857,360,8,2023-01-23,60,Filling,250,Completed
+1858,280,3,2024-12-12,30,Whitening,700,Completed
+1859,164,10,2022-04-16,90,Cleaning,300,Completed
+1860,32,6,2023-06-29,30,Filling,250,Completed
+1861,109,1,2023-02-03,90,Root Canal,1500,Completed
+1862,91,2,2025-05-07,90,Whitening,700,Completed
+1863,42,5,2022-06-17,45,Braces,4000,Completed
+1864,110,5,2025-01-24,90,Implant,5000,Completed
+1865,459,7,2022-01-02,45,Implant,5000,Completed
+1866,102,6,2022-03-16,60,Implant,5000,Completed
+1867,353,3,2023-08-23,90,Root Canal,1500,Completed
+1868,293,7,2023-11-12,90,Whitening,700,Cancelled
+1869,306,4,2025-02-12,30,Filling,250,Completed
+1870,316,3,2023-10-14,30,Crown,1000,Completed
+1871,481,6,2022-09-16,60,Crown,1000,No-show
+1872,479,3,2023-10-06,30,Cleaning,300,Cancelled
+1873,406,7,2024-02-05,90,Implant,5000,Completed
+1874,231,3,2023-08-12,60,Filling,250,Completed
+1875,50,1,2023-06-30,90,Crown,1000,No-show
+1876,216,9,2024-04-28,45,Crown,1000,No-show
+1877,179,4,2023-08-07,45,Filling,250,Completed
+1878,8,6,2022-06-07,45,Crown,1000,Completed
+1879,158,9,2025-07-11,60,Braces,4000,Completed
+1880,234,7,2024-01-15,30,Crown,1000,Completed
+1881,278,7,2025-05-10,90,Whitening,700,Completed
+1882,235,7,2024-06-16,60,Braces,4000,Cancelled
+1883,84,9,2024-10-08,60,Cleaning,300,Completed
+1884,338,7,2025-03-23,90,Root Canal,1500,Completed
+1885,474,2,2024-12-03,60,Crown,1000,Completed
+1886,46,1,2022-12-17,30,Implant,5000,Completed
+1887,385,10,2022-09-10,90,Braces,4000,Completed
+1888,298,1,2023-12-03,30,Crown,1000,Completed
+1889,115,8,2022-04-25,60,Implant,5000,Completed
+1890,241,2,2025-05-26,90,Braces,4000,Completed
+1891,212,7,2025-08-06,60,Implant,5000,Cancelled
+1892,260,5,2022-02-21,30,Whitening,700,Completed
+1893,430,7,2023-04-04,60,Crown,1000,Completed
+1894,213,1,2022-02-01,45,Braces,4000,Cancelled
+1895,192,9,2023-05-11,30,Braces,4000,Completed
+1896,293,7,2023-02-10,60,Whitening,700,Completed
+1897,99,10,2022-06-12,45,Filling,250,No-show
+1898,478,10,2022-04-26,90,Implant,5000,Completed
+1899,200,3,2023-06-15,90,Cleaning,300,Cancelled
+1900,224,4,2022-09-22,90,Whitening,700,Completed
+1901,259,2,2023-08-07,30,Crown,1000,Completed
+1902,470,5,2022-09-07,90,Implant,5000,Completed
+1903,48,1,2025-02-11,45,Whitening,700,Completed
+1904,304,3,2022-04-27,90,Braces,4000,Completed
+1905,472,2,2024-04-29,30,Filling,250,Completed
+1906,67,8,2022-05-25,90,Braces,4000,Completed
+1907,460,4,2023-06-09,60,Cleaning,300,Completed
+1908,126,7,2024-07-11,60,Cleaning,300,Completed
+1909,43,3,2024-08-11,60,Crown,1000,Completed
+1910,444,2,2024-01-20,30,Crown,1000,No-show
+1911,63,2,2024-12-30,30,Root Canal,1500,Cancelled
+1912,93,2,2022-02-18,45,Whitening,700,Completed
+1913,468,4,2023-11-02,30,Root Canal,1500,Completed
+1914,12,7,2024-10-12,90,Braces,4000,Completed
+1915,40,4,2022-09-14,30,Root Canal,1500,No-show
+1916,325,8,2024-08-01,90,Root Canal,1500,Cancelled
+1917,463,3,2023-11-06,45,Cleaning,300,Completed
+1918,178,8,2022-09-02,30,Braces,4000,No-show
+1919,131,2,2022-03-25,30,Cleaning,300,Completed
+1920,12,9,2022-06-07,45,Filling,250,Completed
+1921,59,4,2023-05-30,45,Cleaning,300,Cancelled
+1922,43,3,2022-11-16,30,Whitening,700,Completed
+1923,489,2,2022-10-23,60,Whitening,700,Completed
+1924,151,8,2023-09-28,60,Crown,1000,Completed
+1925,205,4,2024-12-19,90,Root Canal,1500,Completed
+1926,434,5,2024-05-10,60,Cleaning,300,Completed
+1927,393,10,2025-01-26,90,Braces,4000,Completed
+1928,489,8,2025-02-07,60,Cleaning,300,Completed
+1929,383,5,2024-04-19,90,Root Canal,1500,Completed
+1930,197,7,2023-02-17,60,Filling,250,Completed
+1931,460,2,2024-10-23,45,Filling,250,Completed
+1932,491,9,2023-03-14,90,Cleaning,300,Cancelled
+1933,310,9,2023-04-07,60,Filling,250,Completed
+1934,93,6,2023-01-05,60,Root Canal,1500,Completed
+1935,126,2,2022-05-30,90,Implant,5000,Completed
+1936,75,6,2022-03-19,45,Crown,1000,Completed
+1937,6,6,2023-09-03,30,Braces,4000,Completed
+1938,165,4,2024-06-07,45,Root Canal,1500,Completed
+1939,109,9,2024-05-03,30,Root Canal,1500,Completed
+1940,367,10,2025-07-28,45,Braces,4000,Completed
+1941,216,7,2024-02-02,30,Filling,250,Cancelled
+1942,101,1,2022-08-27,60,Implant,5000,Completed
+1943,141,7,2022-03-26,90,Root Canal,1500,Completed
+1944,308,6,2023-07-15,30,Braces,4000,Completed
+1945,146,1,2022-01-06,90,Cleaning,300,Completed
+1946,431,7,2023-10-27,30,Root Canal,1500,Completed
+1947,21,6,2022-05-17,30,Filling,250,Cancelled
+1948,425,7,2023-04-03,30,Braces,4000,Completed
+1949,178,7,2025-07-03,60,Whitening,700,Completed
+1950,253,10,2024-10-25,30,Filling,250,Completed
+1951,233,8,2024-08-29,30,Root Canal,1500,Completed
+1952,317,2,2024-07-21,30,Implant,5000,Completed
+1953,6,3,2024-01-17,30,Cleaning,300,Completed
+1954,371,7,2022-11-07,30,Whitening,700,Cancelled
+1955,371,6,2022-05-31,45,Cleaning,300,Completed
+1956,133,1,2022-02-09,30,Crown,1000,Cancelled
+1957,39,5,2022-11-18,30,Braces,4000,Cancelled
+1958,416,7,2022-09-23,60,Crown,1000,Completed
+1959,71,10,2024-09-18,60,Crown,1000,Completed
+1960,442,3,2023-03-30,90,Braces,4000,Completed
+1961,63,9,2022-05-08,90,Crown,1000,Completed
+1962,251,5,2024-01-06,45,Filling,250,Completed
+1963,116,2,2025-08-03,60,Implant,5000,Completed
+1964,43,6,2022-06-29,60,Implant,5000,Completed
+1965,439,4,2023-04-25,45,Crown,1000,Completed
+1966,31,4,2025-05-04,30,Braces,4000,No-show
+1967,420,7,2023-09-10,30,Crown,1000,Completed
+1968,107,10,2024-01-02,45,Root Canal,1500,Completed
+1969,363,8,2024-01-30,60,Implant,5000,Cancelled
+1970,469,3,2024-10-23,45,Implant,5000,Completed
+1971,232,10,2023-02-16,45,Whitening,700,Completed
+1972,36,5,2022-05-22,45,Implant,5000,Completed
+1973,488,10,2024-09-24,90,Cleaning,300,Completed
+1974,55,2,2024-04-25,30,Cleaning,300,Completed
+1975,96,5,2023-08-26,45,Braces,4000,Cancelled
+1976,232,6,2022-10-15,30,Root Canal,1500,Completed
+1977,44,6,2023-07-31,60,Braces,4000,Cancelled
+1978,258,7,2023-08-16,90,Cleaning,300,Completed
+1979,190,2,2023-07-28,60,Braces,4000,Completed
+1980,476,7,2022-10-17,30,Crown,1000,Completed
+1981,91,10,2023-11-24,45,Whitening,700,Completed
+1982,266,7,2022-03-11,60,Filling,250,Completed
+1983,128,2,2023-02-14,30,Crown,1000,Completed
+1984,19,10,2023-11-15,45,Braces,4000,Completed
+1985,52,5,2023-12-24,60,Cleaning,300,Completed
+1986,208,7,2023-02-14,45,Filling,250,Completed
+1987,422,5,2022-12-18,90,Braces,4000,Completed
+1988,105,6,2025-07-24,90,Cleaning,300,Completed
+1989,376,1,2023-02-22,60,Crown,1000,Completed
+1990,359,10,2024-05-26,30,Cleaning,300,Completed
+1991,465,4,2022-04-06,90,Crown,1000,Completed
+1992,86,3,2022-08-23,45,Whitening,700,Completed
+1993,7,8,2025-03-14,60,Root Canal,1500,Completed
+1994,499,5,2024-12-17,90,Whitening,700,Completed
+1995,437,1,2024-11-02,30,Cleaning,300,Completed
+1996,251,4,2022-05-31,60,Root Canal,1500,Completed
+1997,9,10,2022-05-14,90,Braces,4000,Completed
+1998,258,3,2024-11-03,60,Implant,5000,Completed
+1999,156,6,2023-06-19,45,Implant,5000,Completed
+2000,280,5,2025-06-09,90,Root Canal,1500,Completed
